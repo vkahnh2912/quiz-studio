@@ -1,8 +1,8 @@
 <div align="center">
 
-# HUBT Quiz Studio
+# Quiz Studio
 
-**Hệ thống ôn thi trắc nghiệm HUBT — Làm bài theo phần, chấm điểm tự động, bóc tách & xuất đề PDF**
+**Hệ thống ôn thi trắc nghiệm — Làm bài theo phần, chấm điểm tự động, bóc tách & xuất đề PDF**
 
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=flat-square&logo=php&logoColor=white)](#yêu-cầu-môi-trường)
 [![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=flat-square&logo=sqlite&logoColor=white)](#cấu-trúc-dự-án)
@@ -15,10 +15,10 @@
 
 ## 1. Giới thiệu
 
-**HUBT Quiz Studio** là nền tảng web ôn tập và luyện đề trắc nghiệm dành cho sinh viên (hỗ trợ cả backend **PHP + SQLite/MySQL** lẫn chế độ tĩnh **HTML/JS**). Dự án cho phép nhập đề thông minh từ PDF/JSON, chia đề theo từng phần (`section_number`), chấm điểm tự động, xem lại chi tiết đáp án đúng/sai và xuất đề thi định dạng in/PDF.
+**Quiz Studio** là nền tảng web ôn tập và luyện đề trắc nghiệm dành cho sinh viên (hỗ trợ cả backend **PHP + SQLite/MySQL** lẫn chế độ tĩnh **HTML/JS**). Dự án cho phép nhập đề thông minh từ PDF/JSON, chia đề theo từng phần (`section_number`), chấm điểm tự động, xem lại chi tiết đáp án đúng/sai và xuất đề thi định dạng in/PDF.
 
 - **Tác giả:** Vũ Trọng Khánh
-- **Repository:** https://github.com/vkahnh2912/hubt-quiz-studio
+- **Repository:** https://github.com/vkahnh2912/quiz-studio
 
 ### Tính năng nổi bật
 - **Luyện thi theo từng phần (Section Switcher):** Điều hướng nhanh giữa các phần của đề ngay trong `quiz.php`, ghi nhớ vị trí câu đang làm ở từng phần và hiển thị kết quả/lọc câu theo đúng thứ tự từng phần trong `review.php`.
@@ -45,8 +45,8 @@
 
 ### Bước 1: Clone dự án
 ```bash
-git clone https://github.com/vkahnh2912/hubt-quiz-studio.git
-cd hubt-quiz-studio
+git clone https://github.com/vkahnh2912/quiz-studio.git
+cd quiz-studio
 ```
 
 ### Bước 2: Cài thư viện Python *(nếu dùng tính năng tách đề từ PDF)*
@@ -79,7 +79,7 @@ pip install pymupdf
 ## 5. Cấu trúc dự án
 
 ```text
-hubt-quiz-studio/
+quiz-studio/
 ├── index.php / index.html          # Trang chủ danh sách môn học & quản lý ngân hàng đề
 ├── select.html                     # Giao diện chọn chế độ ôn tập / kiểm tra
 ├── quiz.php / quiz.html            # Giao diện làm bài trắc nghiệm (hỗ trợ chuyển phần)
