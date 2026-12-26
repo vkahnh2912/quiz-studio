@@ -67,6 +67,20 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
     
     .stat-pill.correct { background: var(--success-light); color: var(--success); }
     .stat-pill.wrong { background: var(--danger-light); color: var(--danger); }
+
+    .section-switcher { margin-top: 16px; }
+    .section-switcher .field-label { margin-bottom: 8px; }
+    .section-buttons { display: grid; gap: 6px; }
+    .section-buttons .btn {
+      justify-content: flex-start;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    .section-buttons .btn[aria-current="true"] {
+      background: var(--primary-gradient);
+      border-color: transparent;
+      color: #fff;
+    }
   </style>
 </head>
 <body>
@@ -135,6 +149,10 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
           <button class="btn btn-outline" id="backBtn"><i class="fa-solid fa-arrow-left"></i> Trở về</button>
           <button class="btn secondary" id="retryWrongSideBtn"><i class="fa-solid fa-rotate-left"></i> Làm câu sai</button>
         </div>
+        <nav class="section-switcher" id="sectionSwitcher" aria-labelledby="sectionSwitcherLabel" hidden>
+          <div class="field-label" id="sectionSwitcherLabel">Chuyển phần</div>
+          <div class="section-buttons" id="sectionButtons"></div>
+        </nav>
       </div>
 
       <div class="panel" style="margin-top:20px;">
@@ -214,7 +232,7 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
     <source src="data:audio/wav;base64,UklGRl9vT19XQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav">
   </audio>
 
-  <script src="script.js?v=20261006-answer-labels-2"></script>
+  <script src="script.js?v=20261217-sections"></script>
   <script>
     const paramExamId = <?= $examId ?>;
     const javaDataVersion = '20260930-text-clean-2';
@@ -239,6 +257,8 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
     const qgrid = document.getElementById('qgrid');
     const submitBtn = document.getElementById('submitBtn');
     const sectionProgress = document.getElementById('sectionProgress');
+    const sectionSwitcher = document.getElementById('sectionSwitcher');
+    const sectionButtons = document.getElementById('sectionButtons');
     const progressBarFill = document.getElementById('progressBarFill');
     const progressPercent = document.getElementById('progressPercent');
     const correctCountEl = document.getElementById('correctCount');
@@ -282,8 +302,11 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
     let examMode = false;
     let userAnswers = [];
     let currentIndex = 0;
+    let questionSections = new Map();
+    const lastQuestionBySection = new Map();
     let elapsedSeconds = 0;
     let timerInterval = null;
+    let autoAdvanceTimer = null;
 
     // Khởi tạo bài thi từ Server hoặc LocalStorage
     async function initQuizSession() {
@@ -389,8 +412,25 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
         timerValue.textContent = formatTime(elapsedSeconds);
       }, 1000);
 
-      // Hiển thị câu hỏi đầu tiên
-      renderQuestion(0);
+      questionSections = getQuestionSections(questions);
+      if (Array.from(questionSections.keys()).some(section => section > 0)) {
+        sectionSwitcher.hidden = false;
+        for (const [section, indexes] of questionSections) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'btn btn-outline';
+          button.dataset.section = section;
+          button.textContent = section ? `Phần ${section}` : 'Câu hỏi chung';
+          button.addEventListener('click', () => {
+            renderQuestion(lastQuestionBySection.get(section) ?? indexes[0]);
+            if (window.matchMedia('(max-width: 1200px)').matches) {
+              questionText.closest('.panel').scrollIntoView({ block: 'start' });
+            }
+          });
+          sectionButtons.appendChild(button);
+        }
+      }
+      renderQuestion(questionSections.values().next().value?.[0] ?? 0);
     }
 
     function formatTime(totalSec) {
@@ -520,11 +560,20 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
     // Hiển thị câu hỏi
     function renderQuestion(index) {
       if (index < 0 || index >= totalQuestions) return;
+      clearTimeout(autoAdvanceTimer);
       currentIndex = index;
       const q = questions[index];
+      const section = q.section ?? 0;
+      const sectionIndexes = questionSections.get(section);
+      const position = sectionIndexes.indexOf(index);
       const multiple = isMultipleQuestion(q);
 
-      currentNumEl.textContent = index + 1;
+      lastQuestionBySection.set(section, index);
+      sectionButtons.querySelectorAll('button').forEach(button => {
+        button.setAttribute('aria-current', String(Number(button.dataset.section) === section));
+      });
+
+      currentNumEl.textContent = position + 1;
       questionTypeTag.textContent = multiple ? 'Nhiều đáp án' : 'Một đáp án';
       // Ở trên đã có badge tím 'Câu X', bên dưới hiển thị nội dung câu hỏi sạch sẽ, không bị lặp
       questionText.textContent = formatQuestionText(q.question);
@@ -537,16 +586,17 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
         questionImageWrap.style.display = 'none';
       }
 
-      const answeredTotal = userAnswers.filter(isAnswered).length;
-      sectionProgress.textContent = `${answeredTotal}/${totalQuestions}`;
+      const answeredTotal = sectionIndexes.filter(i => isAnswered(userAnswers[i])).length;
+      sectionProgress.textContent = `${answeredTotal}/${sectionIndexes.length}`;
 
-      const percent = totalQuestions ? Math.round((answeredTotal / totalQuestions) * 100) : 0;
+      const percent = Math.round(answeredTotal / sectionIndexes.length * 100);
       progressBarFill.style.width = percent + '%';
       progressPercent.textContent = percent + '%';
 
       if (!examMode) {
         let correctSoFar = 0, wrongSoFar = 0;
-        userAnswers.forEach((ans, i) => {
+        sectionIndexes.forEach(i => {
+          const ans = userAnswers[i];
           if (!isAnswered(ans)) return;
           if (isCorrectAnswer(ans, questions[i])) correctSoFar++;
           else wrongSoFar++;
@@ -560,7 +610,7 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
       const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
       const userAnswer = userAnswers[index];
       const selectedLabels = getAnswerLabels(userAnswer);
-      const correctLabels = getCorrectLabels(q);
+      const correctLabels = getAcceptedAnswerLabels(q);
 
       letters.forEach(letter => {
         if (!q[letter]) return;
@@ -607,9 +657,9 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
         explanationBox.style.display = 'none';
       }
 
-      renderGrid();
-      prevBtn.disabled = (index === 0);
-      nextBtn.disabled = (index === totalQuestions - 1);
+      renderGrid(sectionIndexes);
+      prevBtn.disabled = position === 0;
+      nextBtn.disabled = position === sectionIndexes.length - 1;
     }
 
     // Chọn đáp án
@@ -633,19 +683,20 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
 
       renderQuestion(currentIndex);
 
-      if (!isMultipleQuestion(q) && autoNextSelect.value === 'on' && currentIndex < totalQuestions - 1) {
-        setTimeout(() => renderQuestion(currentIndex + 1), 400);
+      if (!isMultipleQuestion(q) && autoNextSelect.value === 'on' && !nextBtn.disabled) {
+        autoAdvanceTimer = setTimeout(() => moveQuestion(1), 400);
       }
     }
 
     // Lưới danh sách câu hỏi bên phải
-    function renderGrid() {
+    function renderGrid(sectionIndexes) {
       qgrid.innerHTML = '';
       let currentCell = null;
-      for (let i = 0; i < totalQuestions; i++) {
+      sectionIndexes.forEach((i, position) => {
         const cell = document.createElement('button');
+        cell.type = 'button';
         cell.className = 'qcell';
-        cell.textContent = i + 1;
+        cell.textContent = position + 1;
         if (isAnswered(userAnswers[i])) {
           if (examMode) {
             cell.classList.add('answered-neutral');
@@ -659,19 +710,28 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
         }
         cell.addEventListener('click', () => renderQuestion(i));
         qgrid.appendChild(cell);
-      }
+      });
       if (currentCell) {
-        currentCell.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        const gridBounds = qgrid.getBoundingClientRect();
+        const cellBounds = currentCell.getBoundingClientRect();
+        if (cellBounds.top < gridBounds.top) {
+          qgrid.scrollTop += cellBounds.top - gridBounds.top;
+        } else if (cellBounds.bottom > gridBounds.bottom) {
+          qgrid.scrollTop += cellBounds.bottom - gridBounds.bottom;
+        }
       }
     }
 
     // Điều hướng câu trước / câu sau
-    prevBtn.addEventListener('click', () => {
-      if (currentIndex > 0) renderQuestion(currentIndex - 1);
-    });
-    nextBtn.addEventListener('click', () => {
-      if (currentIndex < totalQuestions - 1) renderQuestion(currentIndex + 1);
-    });
+    function moveQuestion(offset) {
+      const sectionIndexes = questionSections.get(questions[currentIndex]?.section ?? 0);
+      if (!sectionIndexes) return;
+      const target = sectionIndexes[sectionIndexes.indexOf(currentIndex) + offset];
+      if (target !== undefined) renderQuestion(target);
+    }
+
+    prevBtn.addEventListener('click', () => moveQuestion(-1));
+    nextBtn.addEventListener('click', () => moveQuestion(1));
 
     // Lightbox phóng to ảnh
     const imageLightbox = document.getElementById('imageLightbox');
@@ -692,10 +752,10 @@ $examId = (int)($_GET['exam_id'] ?? ($_GET['id'] ?? 0));
 
       if (e.key === 'ArrowLeft') {
         e.preventDefault();
-        if (currentIndex > 0) renderQuestion(currentIndex - 1);
+        moveQuestion(-1);
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
-        if (currentIndex < totalQuestions - 1) renderQuestion(currentIndex + 1);
+        moveQuestion(1);
       }
     });
 

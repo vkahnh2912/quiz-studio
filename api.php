@@ -155,7 +155,8 @@ function handleGetExamDetail(PDO $pdo): void {
             'H' => $q['option_h'] ?? '',
             'correct' => $correct,
             'explanation' => $q['explanation'] ?? '',
-            'image' => $q['image_url'] ?? null
+            'image' => $q['image_url'] ?? null,
+            'section' => isset($q['section_number']) ? (int)$q['section_number'] : null
         ];
     }
 

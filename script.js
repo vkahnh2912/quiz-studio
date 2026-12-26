@@ -53,6 +53,16 @@ function shuffleArray(arr) {
   return a;
 }
 
+function getQuestionSections(questions) {
+  const sections = new Map();
+  questions.forEach((question, index) => {
+    const section = question.section ?? 0;
+    if (!sections.has(section)) sections.set(section, []);
+    sections.get(section).push(index);
+  });
+  return new Map([...sections].sort(([a], [b]) => a - b));
+}
+
 function getCorrectLabels(q) {
   const rawValues = Array.isArray(q.correct) ? q.correct : [q.correct];
   const labels = [];
@@ -70,6 +80,14 @@ function getAnswerLabels(answer) {
   return Array.isArray(answer) ? answer : [answer];
 }
 
+function getAcceptedAnswerLabels(q) {
+  const labels = getCorrectLabels(q);
+  if (labels.length !== 1 || !q[labels[0]]) return labels;
+
+  const correctText = q[labels[0]];
+  return ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'].filter(label => q[label] === correctText);
+}
+
 function sameLabels(a, b) {
   const left = getAnswerLabels(a).slice().sort().join('|');
   const right = getAnswerLabels(b).slice().sort().join('|');
@@ -77,7 +95,11 @@ function sameLabels(a, b) {
 }
 
 function isCorrectAnswer(answer, q) {
-  return sameLabels(answer, getCorrectLabels(q));
+  const correct = getCorrectLabels(q);
+  if (correct.length !== 1) return sameLabels(answer, correct);
+
+  const selected = getAnswerLabels(answer);
+  return selected.length === 1 && getAcceptedAnswerLabels(q).includes(selected[0]);
 }
 
 function shuffleQuestionOptions(q) {

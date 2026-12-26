@@ -1,0 +1,2697 @@
+[
+  {
+    "number": 1,
+    "question": "Data Mining được định nghĩa là gì?",
+    "A": "Khai khoáng dữ liệu",
+    "B": "Là một quy trình tìm kiếm, phát hiện các tri thức mới, tiềm ẩn, hữu dụng trong cơ sở dữ liệu lớn",
+    "C": "Tìm kiếm thông tin trên Internet",
+    "D": "Khai phá dữ liệu",
+    "correct": "B"
+  },
+  {
+    "number": 2,
+    "question": "Thuật ngữ Data Mining dịch ra tiếng Việt có nghĩa là:",
+    "A": "Khai phá tập mục thường xuyên",
+    "B": "Khai phá luật kết hợp",
+    "C": "Khai phá dữ liệu hoặc Khai thác dữ liệu",
+    "D": "Khai phá tri thức từ dữ liệu lớn",
+    "correct": "C"
+  },
+  {
+    "number": 3,
+    "question": "Thuật ngữ Knowledge Discovery from Databases – KDD có nghĩa là:",
+    "A": "Khai thác dữ liệu",
+    "B": "Tìm kiếm dữ liệu",
+    "C": "Khai phá dữ liệu",
+    "D": "Trích chọn các mẫu hoặc tri thức hấp dẫn (không tắm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn",
+    "correct": "D"
+  },
+  {
+    "number": 4,
+    "question": "Phát biểu nào sau đây là đúng?",
+    "A": "Tiền xử lí dữ liệu là quá trình tìm kiếm thông tin có ích từ cơ sở dữ liệu lớn",
+    "B": "Thuật ngữ Data Mining đồng nghĩa với thuật ngữ Knowledge Discovery from Databases",
+    "C": "Data Mining là quá trình tìm kiếm thông tin có ích trên Internet",
+    "D": "Data Mining là một bước trong quá trình khai phá tri thức-KDD",
+    "correct": "D"
+  },
+  {
+    "number": 5,
+    "question": "Hiện nay, Data Mining đã được ứng dụng trong:",
+    "A": "Hệ quản trị CSDL SQL Server",
+    "B": "Microsoft Word 2010",
+    "C": "Hệ quản trị CSDL Foxpro",
+    "D": "Hệ quản trị CSDL Access",
+    "correct": "A"
+  },
+  {
+    "number": 6,
+    "question": "Thuật ngữ Tiền xử lí dữ liệu bằng tiếng Anh là:",
+    "A": "Data Process",
+    "B": "Data Processing",
+    "C": "Preprocessing in Database",
+    "D": "Data Preprocessing",
+    "correct": "D"
+  },
+  {
+    "number": 7,
+    "question": "Cho CSDL Giao tác như hình vẽ. Số lượng giao dịch trong cơ sở dữ liệu là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-214933_1767451810.png",
+    "A": "10",
+    "B": "16",
+    "C": "5",
+    "D": "6",
+    "correct": "C"
+  },
+  {
+    "number": 8,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ của tập mục X={A, M} là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-214933_1767451834.png",
+    "A": "2 (40%)",
+    "B": "3 (60%)",
+    "C": "4 (80%)",
+    "D": "5 (100%)",
+    "correct": "B"
+  },
+  {
+    "number": 9,
+    "question": "Thuật toán Apriori có nhược điểm chính là:",
+    "A": "Thuật toán quá phức tạp, khó hiểu",
+    "B": "Tốn nhiều bộ nhớ và thời gian. Không thích hợp với các mẫu lớn. Chi phí để duyệt CSDL nhiều.",
+    "C": "Kết quả của thuật toán không ứng dụng được trong các bài toán thực tế",
+    "D": "Không tìm được các tập thường xuyên",
+    "correct": "B"
+  },
+  {
+    "number": 10,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên thỏa Min_support:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451862.png",
+    "A": "{D}",
+    "B": "{B, C, D}",
+    "C": "{A,D}",
+    "D": "{A,C}",
+    "correct": "D"
+  },
+  {
+    "number": 11,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục không thường xuyên thỏa Min_support:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451882.png",
+    "A": "{B, E}",
+    "B": "{A,E}",
+    "C": "{A,C}",
+    "D": "{A,C,D}",
+    "correct": "D"
+  },
+  {
+    "number": 12,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào không là tập mục thường xuyên:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451899.png",
+    "A": "{B, E}",
+    "B": "{A, C}",
+    "C": "{A, E}",
+    "D": "{D}",
+    "correct": "D"
+  },
+  {
+    "number": 13,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori, sau lần duyệt thứ nhất, tập mục chứa 1-item bị loại bỏ là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451914.png",
+    "A": "{A}, {D}",
+    "B": "{B}",
+    "C": "{D}",
+    "D": "{A}",
+    "correct": "C"
+  },
+  {
+    "number": 14,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào không là tập mục thường xuyên:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451935.png",
+    "A": "{B, E}",
+    "B": "{A, C}",
+    "C": "{A, E}",
+    "D": "{B, D}",
+    "correct": "D"
+  },
+  {
+    "number": 15,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là 75%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451958.png",
+    "A": "{A, E}",
+    "B": "{B, E}",
+    "C": "{A, C}",
+    "D": "{B, C}",
+    "correct": "B"
+  },
+  {
+    "number": 16,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là = 70%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451970.png",
+    "A": "{B, C, D}",
+    "B": "{A, C, D}",
+    "C": "Không có tập nào",
+    "D": "{A, E}",
+    "correct": "C"
+  },
+  {
+    "number": 17,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào thỏa mãn các điều kiện đã cho:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451983.png",
+    "A": "A → D",
+    "B": "A → E",
+    "C": "A → C",
+    "D": "AB → C",
+    "correct": "C"
+  },
+  {
+    "number": 18,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào thỏa mãn các điều kiện đã cho:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767451996.png",
+    "A": "A→E",
+    "B": "AB→C",
+    "C": "A→D",
+    "D": "B→E",
+    "correct": "D"
+  },
+  {
+    "number": 19,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào thỏa mãn các điều kiện đã cho:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767452010.png",
+    "A": "A→D",
+    "B": "A→C",
+    "C": "A→E",
+    "D": "AB→C",
+    "correct": "B"
+  },
+  {
+    "number": 20,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào có độ tin cậy = 100%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215041_1767452022.png",
+    "A": "AD→E",
+    "B": "A→C",
+    "C": "A→D",
+    "D": "AB→C",
+    "correct": "B"
+  },
+  {
+    "number": 21,
+    "question": "Cho tập mục thường xuyên X={A, B}, từ tập X có thể sinh ra các luật kết hợp sau:",
+    "A": "B→A",
+    "B": "A→B",
+    "C": "A→B, B→A, A→AE và AE → B",
+    "D": "A→B, B→A, không tính luật AB → AE và AE → AB",
+    "correct": "D"
+  },
+  {
+    "number": 22,
+    "question": "Cho FP-Tree như hình vẽ, có mấy đường đi kết thúc ở nút m:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215347_1767452061.png",
+    "A": "3 đường đi",
+    "B": "1 đường đi",
+    "C": "2 đường đi",
+    "D": "Không xác định",
+    "correct": "C"
+  },
+  {
+    "number": 23,
+    "question": "Cho FP-Tree như hình vẽ, có mấy đường đi kết thúc ở nút p:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215347_1767452099.png",
+    "A": "1 đường đi",
+    "B": "3 đường đi",
+    "C": "4 đường đi",
+    "D": "2 đường đi",
+    "correct": "D"
+  },
+  {
+    "number": 24,
+    "question": "Hai thuật toán FP-Growth và Apriori dùng để:",
+    "A": "Tìm các luật kết hợp",
+    "B": "Thực hiện công việc khác",
+    "C": "Tìm các tập mục có k - item",
+    "D": "Tìm các tập mục thường xuyên",
+    "correct": "D"
+  },
+  {
+    "number": 25,
+    "question": "Phương pháp nào không phải là phương pháp phân lớp:",
+    "A": "Chia các đối tượng thành từng lớp để giảng dạy",
+    "B": "Phân lớp dựa trên Cây quyết định",
+    "C": "Phân lớp dựa trên xác suất Bayes",
+    "D": "Phân lớp dựa trên Mang Nơron",
+    "correct": "A"
+  },
+  {
+    "number": 26,
+    "question": "Cho tập ví dụ học như bảng. Có bao nhiêu thuộc tính để phân lớp?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215502_1767452130.png",
+    "A": "3 thuộc tính",
+    "B": "6 thuộc tính",
+    "C": "4 thuộc tính",
+    "D": "5 thuộc tính",
+    "correct": "C"
+  },
+  {
+    "number": 27,
+    "question": "Cho tập ví dụ học như bảng. Thuộc tính kết luận Play Ball có bao nhiêu giá trị:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215502_1767452144.png",
+    "A": "5 giá trị",
+    "B": "1 giá trị",
+    "C": "2 giá trị",
+    "D": "3 giá trị",
+    "correct": "C"
+  },
+  {
+    "number": 28,
+    "question": "Cho tập ví dụ học như bảng. Các thuộc tính dùng để phân lớp là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215502_1767452156.png",
+    "A": "Day, Outlook, Temperature, Humidity, Wind",
+    "B": "Outlook, Temperature, Humidity, Wind",
+    "C": "Day, Outlook, Temperature, Humidity, Wind, Play Ball",
+    "D": "Outlook, Temperature, Humidity, Wind, Play Ball",
+    "correct": "B"
+  },
+  {
+    "number": 29,
+    "question": "Khi chọn 1 thuộc tính A để làm gốc cây quyết định. Nếu thuộc tính A có 3 giá trị thì cây quyết định có bao nhiêu nhánh?",
+    "A": "2 nhánh",
+    "B": "Nhiều nhánh",
+    "C": "Phải biết kết luận C có bao nhiêu giá trị thì mới phân nhánh được",
+    "D": "3 nhánh",
+    "correct": "D"
+  },
+  {
+    "number": 30,
+    "question": "Sử dụng thuật toán ILA, khi kết luận C có n giá trị thì ta cần chia bảng chứa các ví dụ học thành mấy bảng con:",
+    "A": "không phải chia",
+    "B": "n bảng con",
+    "C": "2 bảng con",
+    "D": "Thành nhiều bảng tùy theo giá trị của n",
+    "correct": "B"
+  },
+  {
+    "number": 31,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA, cần chia bảng ví dụ học này thành mấy bảng con:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215502_1767452177.png",
+    "A": "không cần chia",
+    "B": "3 bảng",
+    "C": "2 bảng",
+    "D": "Tùy theo thuộc tính được chọn",
+    "correct": "C"
+  },
+  {
+    "number": 32,
+    "question": "Cho giá trị của A là 3500, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân-- decimal scale, giá trị của A sau khi chuẩn hóa là:",
+    "A": "0.35",
+    "B": "3.5",
+    "C": "0.015",
+    "D": "35.0",
+    "correct": "A"
+  },
+  {
+    "number": 33,
+    "question": "ID3 sử dụng hàm hàm nào để xác định thuộc tính làm gốc phân nhánh trong quá trình xây dựng cây quyết định:",
+    "A": "Gain",
+    "B": "Entropy",
+    "C": "Gainratio",
+    "D": "Entropy và Gain",
+    "correct": "D"
+  },
+  {
+    "number": 34,
+    "question": "Đường kính của cụm được định nghĩa là khoảng cách giữa 2 phần tử xa nhau nhất trong cùng 1 cụm. Cho 1 cụm gồm các phần tử C={x1, x2, x3, x4} với x1(0,0), x2(1,0), x3(6,0), x4(10, 0)",
+    "A": "d=4",
+    "B": "d=6",
+    "C": "d=1",
+    "D": "d=10",
+    "correct": "D"
+  },
+  {
+    "number": 35,
+    "question": "Cho miền giá trị của A từ -186 đến 917. Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân-- decimal scale, miền giá trị của A sau khi chuẩn hóa là:",
+    "A": "0.0 đến 1.0",
+    "B": "- 0.186 đến 0.917",
+    "C": "0.0 đến 9.17",
+    "D": "Giá trị khác",
+    "correct": "B"
+  },
+  {
+    "number": 36,
+    "question": "Gom cụm (clustering) là gì:",
+    "A": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử khác nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử trong cùng một nhóm",
+    "B": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao dễ sử dụng nhất.",
+    "C": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia các đối tượng thành từng nhóm sao cho số nhóm là ít nhất.",
+    "D": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử trong cùng một nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử của nhóm này với các phần tử của nhóm khác.",
+    "correct": "D"
+  },
+  {
+    "number": 37,
+    "question": "Thuật ngữ tiếng Anh nào có nghĩa là phân cụm dữ liệu",
+    "A": "Data Classification",
+    "B": "Data Mining",
+    "C": "Association Rule",
+    "D": "Data Clustering",
+    "correct": "D"
+  },
+  {
+    "number": 38,
+    "question": "Thuật ngữ tiếng Anh nào có nghĩa là Khai phá dữ liệu",
+    "A": "Data Clustering",
+    "B": "Association Rule",
+    "C": "Data Mining",
+    "D": "Data Classification",
+    "correct": "C"
+  },
+  {
+    "number": 39,
+    "question": "Thuật ngữ tiếng Anh nào có nghĩa là Phân lớp dữ liệu",
+    "A": "Data Clustering",
+    "B": "Data Classification",
+    "C": "Association Rule",
+    "D": "Data Mining",
+    "correct": "B"
+  },
+  {
+    "number": 40,
+    "question": "Có N phần tử cần chia thành 1 cụm. Hỏi có bao nhiêu cách chia cụm:",
+    "A": "2 cách",
+    "B": "1 cách",
+    "C": "N cách",
+    "D": "0 cách",
+    "correct": "B"
+  },
+  {
+    "number": 41,
+    "question": "Có N phần tử cần chia thành m cụm, với m>N. Hỏi có bao nhiêu cách chia cụm:",
+    "A": "N cách",
+    "B": "m cách",
+    "C": "2 cách",
+    "D": "0 cách",
+    "correct": "D"
+  },
+  {
+    "number": 42,
+    "question": "Có bao nhiêu thuật toán phân cụm:",
+    "A": "Chỉ có 2 thuật toán Liên kết đơn và k-mean",
+    "B": "Chỉ có 2 thuật toán Liên kết đơn và liên kết đầy đủ",
+    "C": "Chỉ có 3 thuật toán Liên kết đơn, liên kết đầy đủ, k-mean",
+    "D": "Rất nhiều",
+    "correct": "D"
+  },
+  {
+    "number": 43,
+    "question": "Trong thuật toán phân cụm k-mean, ban đầu k tâm được chọn:",
+    "A": "Chọn k phần tử nằm ở tâm",
+    "B": "Chọn ngẫu nhiên",
+    "C": "Chọn k các phần tử có giá trị nhỏ nhất",
+    "D": "Chọn k phần tử có giá trị bằng giá trị trung bình của các phần tử trong tập dữ liệu",
+    "correct": "B"
+  },
+  {
+    "number": 44,
+    "question": "Sử dụng thuật toán k-mean để chia N điểm vào k cụm, khi đó:",
+    "A": "k=N",
+    "B": "k>N",
+    "C": "k khác N",
+    "D": "k<=N",
+    "correct": "D"
+  },
+  {
+    "number": 45,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Khoảng cách giữa 2 phần tử x1 và x2 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215636_1767452225.png",
+    "A": "bằng 0",
+    "B": "bằng 2",
+    "C": "bằng 9",
+    "D": "bằng 1",
+    "correct": "D"
+  },
+  {
+    "number": 46,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Khoảng cách giữa 2 phần tử x1 và x5 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215636_1767452243.png",
+    "A": "bằng 0",
+    "B": "bằng 2",
+    "C": "bằng 9",
+    "D": "bằng 5",
+    "correct": "D"
+  },
+  {
+    "number": 47,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự. Sử dụng thuật toán liên kết đơn (Single Linkage), bước đầu tiên 2 phần tử nào được chọn để gom thành 1 cụm:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215636_1767452255.png",
+    "A": "x1 và x3",
+    "B": "x2 và x3",
+    "C": "x3 và x5",
+    "D": "x1 và x2",
+    "correct": "D"
+  },
+  {
+    "number": 48,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage), bước đầu tiên 2 phần tử nào được chọn để gom thành 1 cụm:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215636_1767452269.png",
+    "A": "x1 và x3",
+    "B": "x2 và x3",
+    "C": "x1 và x2",
+    "D": "x3 và x5",
+    "correct": "C"
+  },
+  {
+    "number": 49,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 2.5 hỏi có mấy cụm được sinh ra:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215752_1767452292.png",
+    "A": "2 cụm",
+    "B": "1 cụm",
+    "C": "4 cụm",
+    "D": "3 cụm",
+    "correct": "D"
+  },
+  {
+    "number": 50,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 5 hỏi có mấy cụm được sinh ra:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215752_1767452302.png",
+    "A": "2 cụm",
+    "B": "1 cụm",
+    "C": "3 cụm",
+    "D": "4 cụm",
+    "correct": "B"
+  },
+  {
+    "number": 51,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 3.5 hỏi có mấy cụm được sinh ra:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215752_1767453120.png",
+    "A": "4 cụm",
+    "B": "2 cụm",
+    "C": "3 cụm",
+    "D": "1 cụm",
+    "correct": "B"
+  },
+  {
+    "number": 52,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 1.5 hỏi có mấy cụm được sinh ra:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215752_1767453144.png",
+    "A": "5 cụm",
+    "B": "2 cụm",
+    "C": "4 cụm",
+    "D": "1 cụm",
+    "correct": "C"
+  },
+  {
+    "number": 53,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 0.5 hỏi có mấy cụm được sinh ra:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-215752_1767453159.png",
+    "A": "4 cụm",
+    "B": "2 cụm",
+    "C": "5 cụm",
+    "D": "1 cụm",
+    "correct": "C"
+  },
+  {
+    "number": 54,
+    "question": "ID3 viết tắt của cụm từ nào?",
+    "A": "Items Desc 3",
+    "B": "3 Interacty Rich",
+    "C": "Interface Dictionary 3",
+    "D": "Interactive Dichotomizer 3",
+    "correct": "D"
+  },
+  {
+    "number": 55,
+    "question": "Nhiệm vụ của thuật toán ID3 là?",
+    "A": "Không giải quyết vấn đề liên quan tới cây quyết định",
+    "B": "Tìm ra một tập trong cây",
+    "C": "Đưa ra cây quyết định từ một tập dữ liệu huấn luyện",
+    "D": "Không có cây quyết định được tìm ra",
+    "correct": "C"
+  },
+  {
+    "number": 56,
+    "question": "Phần mềm nào sau đây sử dụng minh họa thuật toán Apriori",
+    "A": "Phần mềm Prolog",
+    "B": "Phần mềm Spy bot",
+    "C": "Phần mềm Project",
+    "D": "Phần mềm Weka",
+    "correct": "D"
+  },
+  {
+    "number": 57,
+    "question": "Phần mềm Weka cài đặt một số thuật toán trong lĩnh vực nào?",
+    "A": "Học máy",
+    "B": "Tìm kiếm văn bản",
+    "C": "Trí tuệ nhân tạo",
+    "D": "Data Mining",
+    "correct": "D"
+  },
+  {
+    "number": 58,
+    "question": "Đầu vào của thuật toán FPgrowth là gì?",
+    "A": "Tập các mục thường xuyên",
+    "B": "Một CSDL giao dịch, min_sup_count",
+    "C": "Độ hỗ trợ",
+    "D": "Độ tin cậy",
+    "correct": "B"
+  },
+  {
+    "number": 59,
+    "question": "Đầu ra của thuật toán FP_growth là gì?",
+    "A": "Một CSDL giao dịch, min_sup_count",
+    "B": "Độ hỗ trợ",
+    "C": "Support",
+    "D": "Tập các mục thường xuyên",
+    "correct": "D"
+  },
+  {
+    "number": 60,
+    "question": "Giá trị Gain của thuộc tính A trong tập S ký hiệu là?",
+    "A": "Gain(A,S)",
+    "B": "Gain(S,A)",
+    "C": "Gain(entropy,S, A)",
+    "D": "Gain(S,A,entropy)",
+    "correct": "B"
+  },
+  {
+    "number": 61,
+    "question": "Quá trình khai phá tri thức trong CSDL (KDD) có thể phân chia thành các giai đoạn sau:",
+    "A": "Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức",
+    "B": "Tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức",
+    "C": "Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, khai phá luật kết hợp",
+    "D": "Tiền xử lý dữ liệu, phân lớp, phân cụm, đánh giá và biểu diễn tri thức",
+    "correct": "A"
+  },
+  {
+    "number": 62,
+    "question": "Các loại đặc trưng của dữ liệu:",
+    "A": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng theo chiều dài",
+    "B": "Đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ",
+    "C": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ",
+    "D": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng theo khối lượng",
+    "correct": "C"
+  },
+  {
+    "number": 63,
+    "question": "Một số bài toán điển hình trong khai phá dữ liệu là:",
+    "A": "Khai phá luật kết hợp, xây dựng máy tìm kiếm...",
+    "B": "Khai phá luật kết hợp, phân loại, phân cụm, hồi qui...",
+    "C": "Web mining, Text mining, mạng nơron...",
+    "D": "Bài toán nhận dạng, bài toán tìm kiếm thông tin, bài toán lựa chọn đặc trưng...",
+    "correct": "B"
+  },
+  {
+    "number": 64,
+    "question": "Một số thách thức lớn trong quá trình khai phá dữ liệu là (chọn đáp án đúng nhất):",
+    "A": "Trình độ của con người còn hạn chế, dữ liệu không được lưu trữ tập trung...",
+    "B": "Dữ liệu quá lớn, máy khai phá dữ liệu có tốc độ hạn chế...",
+    "C": "Tốc độ xử lý của máy tính còn hạn chế, dữ liệu thường xuyên thay đổi...",
+    "D": "Dữ liệu quá lớn, dữ liệu bị thiếu hoặc nhiễu, sự phức tạp của dữ liệu, dữ liệu thường xuyên thay đổi...",
+    "correct": "D"
+  },
+  {
+    "number": 65,
+    "question": "Một số lĩnh vực liên quan đến khai phá tri thức – KDD là:",
+    "A": "Machine Learning, Programming, Statistics, Databases...",
+    "B": "Machine Learning, Visualization, Statistics, BioInformatics...",
+    "C": "Support Vector Machine, Clustering, Statistics, Databases...",
+    "D": "Machine Learning, Visualization, Statistics, Databases...",
+    "correct": "D"
+  },
+  {
+    "number": 66,
+    "question": "Khai phá dữ liệu có lợi ích gì?",
+    "A": "Cung cấp hỗ trợ ra quyết định, dự báo, khái quát dữ liệu...",
+    "B": "Tìm kiếm các quy luật, tìm kiếm các cụm và phân loại dữ liệu",
+    "C": "Tìm kiếm nhanh thông tin, thống kê dữ liệu, chọn đặc trưng của dữ liệu...",
+    "D": "Tạo ra cơ sở tri thức mới, hỗ trợ dự báo thời tiết, dự báo động đất, dự báo sóng thần...",
+    "correct": "A"
+  },
+  {
+    "number": 67,
+    "question": "Làm sạch dữ liệu (Data Cleaning) là quá trình:",
+    "A": "Làm trơn dữ liệu nhiễu",
+    "B": "Tổ hợp nhiều nguồn dữ liệu khác nhau",
+    "C": "Loại bỏ nhiễu và dữ liệu không nhất quán",
+    "D": "Tìm kiếm dữ liệu có ích trong cơ sở dữ liệu lớn",
+    "correct": "C"
+  },
+  {
+    "number": 68,
+    "question": "Một số ứng dụng tiềm năng của Khai phá dữ liệu:",
+    "A": "Tìm kiếm văn bản, Tìm kiếm hình ảnh, Tìm kiếm tri thức mới trên Internet...",
+    "B": "Phân tích thị trường chứng khoán, bất động sản, tìm kiếm dữ liệu bằng các máy tìm kiếm...",
+    "C": "Phân tích tâm lí khách hàng, Hỗ trợ kinh doanh, tối ưu hóa phần cứng máy tính...",
+    "D": "Phân tích và quản lý thị trường, Quản lý và phân tích rủi ro, Quản lý và phân tích các sai hỏng, Khai thác Web, Khai thác văn bản (text mining)...",
+    "correct": "D"
+  },
+  {
+    "number": 69,
+    "question": "Các cơ sở dữ liệu cần khai phá là:",
+    "A": "Cơ sở dữ liệu khách hàng, cơ sở dữ liệu nghiên cứu không gian, cơ sở dữ liệu trong ngân hàng, cơ sở dữ liệu thống kê...",
+    "B": "Cơ sở dữ liệu tuyển sinh đại học, cơ sở dữ liệu dự báo thời tiết, cơ sở dữ liệu thống kê dân số...",
+    "C": "Text, XML, Multi-media, WWW, ...",
+    "D": "Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian, Text, XML, Multi- media, WWW, ...",
+    "correct": "D"
+  },
+  {
+    "number": 70,
+    "question": "Thuật ngữ Big Data có nghĩa là:",
+    "A": "Big data nói đến các tập dữ liệu rất lớn và phức tạp tới mức các kỹ thuật IT truyền thống không xử lí nổi.",
+    "B": "Dữ liệu rất lớn",
+    "C": "Dữ liệu được tích hợp từ nhiều nguồn khác nhau",
+    "D": "Dữ liệu không lỗ trên Internet",
+    "correct": "A"
+  },
+  {
+    "number": 71,
+    "question": "Thuật ngữ BioInformatics có nghĩa là:",
+    "A": "Khai thác các thông tin có ích trong lĩnh vực y học",
+    "B": "Giải quyết các bài toán sinh học bằng việc sử dụng các phương pháp của khoa học tính toán",
+    "C": "Sinh học phân tử",
+    "D": "Tìm kiếm dữ liệu mới từ sinh học",
+    "correct": "B"
+  },
+  {
+    "number": 72,
+    "question": "Phát biểu nào sau đây là đúng:",
+    "A": "Tiền xử lí dữ liệu là chọn ra các đặc trưng tiêu biểu trong tập dữ liệu lớn",
+    "B": "Data Mining là một bước quan trọng trong quá trình khai phá tri thức từ dữ liệu – KDD",
+    "C": "Mọi dữ liệu đều có thể tìm kiếm được bằng máy tìm kiếm của Google",
+    "D": "Data Mining là công cụ giúp các lập trình viên dễ dàng tìm kiếm thông tin hơn",
+    "correct": "B"
+  },
+  {
+    "number": 73,
+    "question": "Làm sạch dữ liệu là:",
+    "A": "Chuẩn hóa và tổng hợp",
+    "B": "Tích hợp CSDL, khối dữ liệu hoặc tập tin phức",
+    "C": "Bước cuối cùng trong quá trình Data Mining",
+    "D": "Điền giá trị thiếu, làm trơn dữ liệu nhiễu, định danh hoặc xóa ngoại lai, và khử tính không nhất quán",
+    "correct": "D"
+  },
+  {
+    "number": 74,
+    "question": "Các bài toán thuộc làm sạch dữ liệu là:",
+    "A": "Xử lý giá trị thiếu, Dữ liệu nhiễu: định danh ngoại lai và làm trơn, Chỉnh sửa dữ liệu không nhất quán, Giải quyết tính dư thừa tạo ra sau tích hợp dữ liệu.",
+    "B": "Làm trơn theo biên, phương pháp đóng thùng, điền giá trị thiếu, Giải quyết tính dư thừa tạo ra sau tích hợp dữ liệu.",
+    "C": "Phân cụm, phân lớp, hồi quy, biểu diễn dữ liệu.",
+    "D": "Phân cụm, tìm luật kết hợp, tìm kiếm đặc trưng",
+    "correct": "A"
+  },
+  {
+    "number": 75,
+    "question": "Cho một tập dữ liệu có n đặc trưng. Có bao nhiêu tập con không rỗng chứa các đặc trưng được lựa chọn:",
+    "A": "2^n",
+    "B": "n^2",
+    "C": "2^n -1",
+    "D": "Vô số tập con",
+    "correct": "C"
+  },
+  {
+    "number": 76,
+    "question": "Một số phương pháp loại bỏ dữ liệu nhiễu là:",
+    "A": "Loại bỏ dựa trên quan sát, loại bỏ khi lựa chọn đặc trưng",
+    "B": "Loại bỏ toàn bộ dữ liệu bị nhiễu và thay thế bằng tập dữ liệu mới, lựa chọn các đặc trưng quan trọng",
+    "C": "Sử dụng các thuật toán phân lớp, phân cụm, tìm luật kết hợp",
+    "D": "Bỏ qua bản ghi có dữ liệu bị thiếu, điền giá trị thiếu bằng tay, điền giá trị tự động",
+    "correct": "D"
+  },
+  {
+    "number": 77,
+    "question": "Cho bản ghi dữ liệu, giá trị của các thuộc tính như sau: X=(6, 2, 5, 7, 5, ?). Dấu hỏi là giá trị của thuộc tính bị thiếu. Sử dụng phương pháp tính trung bình giá trị của các thuộc tính của bàn ghi hiện có, hãy cho biết vị trí dấu hỏi điền giá trị là bao nhiêu:",
+    "A": "6",
+    "B": "9",
+    "C": "5",
+    "D": "Giá trị khác",
+    "correct": "C"
+  },
+  {
+    "number": 78,
+    "question": "Khi xử lý thiếu giá trị của các bản ghi dữ liệu, phương pháp 'Bỏ qua bản ghi có giá trị thiếu' chỉ thích hợp khi:",
+    "A": "Không thể bỏ qua, phải tìm các giá trị để điền vào các bản ghi bị thiếu",
+    "B": "Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ lớn trong toàn bộ dữ liệu",
+    "C": "Có thể bỏ qua tất cả các bản ghi bị thiếu",
+    "D": "Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ nhỏ trong toàn bộ dữ liệu",
+    "correct": "D"
+  },
+  {
+    "number": 79,
+    "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X là một tập chứa các mục thuộc I. Giao dịch hỗ trợ X là giao dịch chứa tất cả các mục có trong X. Độ hỗ trợ của tập mục X được định nghĩa là:",
+    "A": "Support(X)=Số lượng giao dịch hỗ trợ X / N * ||, trong đó || là tổng số mục trong CSDL",
+    "B": "Support(X)=Số lượng giao dịch hỗ trợ X *100%",
+    "C": "Support(X)=Số lượng giao dịch hỗ trợ X",
+    "D": "Support(X)=Số lượng giao dịch hỗ trợ X / N",
+    "correct": "D"
+  },
+  {
+    "number": 80,
+    "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X, Y là tập chứa các mục thuộc I. Độ tin cậy của luật kết hợp X ⇒ Y được định nghĩa là:",
+    "A": "Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ X / Số lượng giao dịch hỗ trợ Y",
+    "B": "Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ Y",
+    "C": "Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X",
+    "D": "Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y /N",
+    "correct": "C"
+  },
+  {
+    "number": 81,
+    "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X, Y là tập chứa các mục thuộc I. Độ hỗ trợ của luật kết hợp X ⇒ Y được định nghĩa là:",
+    "A": "Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ Y",
+    "B": "Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X",
+    "C": "Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X / Số lượng giao dịch hỗ trợ Y",
+    "D": "Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / N",
+    "correct": "D"
+  },
+  {
+    "number": 82,
+    "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. Min_Supp là độ hỗ trợ tối thiểu. X là tập chứa các mục thuộc I. Tập mục X được gọi là tập mục thường xuyên (frequent itemset) nếu:",
+    "A": "Support(X)<=Min_Supp",
+    "B": "Support(X)= Min_Supp",
+    "C": "Support(X)>=Min_Supp",
+    "D": "Support(X) > Min_Supp/N",
+    "correct": "C"
+  },
+  {
+    "number": 83,
+    "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. Min_Supp là độ hỗ trợ tối thiểu, Min_Conf là độ tin cậy tối thiểu. X, Y là tập chứa các mục thuộc I. Luật kết hợp X→Y được chọn nếu:",
+    "A": "Support(X→Y)=Min_Supp, Confidence(X→Y)=Min_Conf",
+    "B": "Support(X→Y)<Min_Supp, Confidence(X→Y)<Min_Conf",
+    "C": "Support(X→Y)>Min_Supp, Confidence(X→Y)=Min_Conf",
+    "D": "Support(X→Y)>=Min_Supp, Confidence(X→Y)>=Min_Conf",
+    "correct": "D"
+  },
+  {
+    "number": 84,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Các tập mục thường xuyên có 1 mục thỏa mãn Min_Supp là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453203.png",
+    "A": "F:4, C:4",
+    "B": "A:3, C:3, M:3, P:3",
+    "C": "C:4, A:3, C:3, M:3, P:3",
+    "D": "F:4, C:4, A:3, C:3, M:3, P:3",
+    "correct": "D"
+  },
+  {
+    "number": 85,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Tập mục thường xuyên có 4 mục thỏa mãn Min_Supp là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453228.png",
+    "A": "FCAM:4",
+    "B": "FC:4",
+    "C": "FCAM:3",
+    "D": "FCAM:2",
+    "correct": "C"
+  },
+  {
+    "number": 86,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Cơ sở điều kiện của nút M là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453251.png",
+    "A": "F: 3, C:3, A:3",
+    "B": "{F:2, C:2, A:2}",
+    "C": "(F:2, C:2, A:2) và { F:1, C:1, A:1, B:1}",
+    "D": "F:1, C:1, A:1",
+    "correct": "C"
+  },
+  {
+    "number": 87,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Cơ sở điều kiện của nút M là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453264.png",
+    "A": "{F:2, C:2, A:2, M:2}",
+    "B": "C:3",
+    "C": "(F:2, C:2, A:2, M:2) và { C:1, B:1}",
+    "D": "F: 3, C:3, A:3",
+    "correct": "C"
+  },
+  {
+    "number": 88,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Cây điều kiện FP của P là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453275.png",
+    "A": "Cây điều kiện là rỗng",
+    "B": "(C:3)| p",
+    "C": "{CF:3}|p",
+    "D": "{C:4}|p",
+    "correct": "B"
+  },
+  {
+    "number": 89,
+    "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%. Cây điều kiện FP của A là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221302_1767453286.png",
+    "A": "(F:3, C:3) | p",
+    "B": "{CF:3} | p",
+    "C": "{C:4} | p",
+    "D": "Cây điều kiện là rỗng",
+    "correct": "A"
+  },
+  {
+    "number": 90,
+    "question": "Cho CSDL giao dịch gồm N mục phân biệt, tổng số các tập mục được sinh ra (không tính tập rỗng) là:",
+    "A": "2^N",
+    "B": "N",
+    "C": "2^N - 1",
+    "D": "Vô số tập mục",
+    "correct": "C"
+  },
+  {
+    "number": 91,
+    "question": "Cho A, B, C, D là các item và A→BC là luật kết hợp thỏa mãn độ hỗ trợ tối thiểu Min_Sup và độ tin cậy tối thiểu Min_Conf. Hãy cho biết luật kết hợp nào sau đây chắc chắn thỏa mãn Min_Sup và Min_Conf mà không cần phải tính độ hỗ trợ và độ tin cậy:",
+    "A": "A→D",
+    "B": "AB→C",
+    "C": "ABD→C",
+    "D": "D→C",
+    "correct": "B"
+  },
+  {
+    "number": 92,
+    "question": "Cho A, B, C, là các item và A→BC là luật kết hợp thỏa mãn độ hỗ trợ tối thiểu Min_Sup và độ tin cậy tối thiểu Min_Conf. Ta thấy rằng luật kết hợp AB→C cũng thỏa mãn điều kiện về độ hỗ trợ tối thiểu và độ tin cậy tối thiểu vì:",
+    "A": "Confidence(AB→C) = Confidence(A→BC)",
+    "B": "Chưa kết luận được AB→C có thỏa độ hỗ trợ tối tiểu và độ tin cậy tối thiểu hay không",
+    "C": "Confidence(AB→C) >= Confidence(A→BC)",
+    "D": "Confidence(AB→C) <= Confidence(A→BC)",
+    "correct": "C"
+  },
+  {
+    "number": 93,
+    "question": "Cho A, B, C, D là các mục trong cơ sở dữ liệu giao dịch. Kết luận nào sau đây là sai:",
+    "A": "Support(ABC) >= Support(ABCD)",
+    "B": "Support(AB) <= Support(A)",
+    "C": "Support(AB) >= Support(ABC)",
+    "D": "Support(ABC) < Support(ABCD)",
+    "correct": "D"
+  },
+  {
+    "number": 94,
+    "question": "Phát biểu nào sau đây là đúng:",
+    "A": "Confidence(AC→ B) >= Confidence(A→ BC)",
+    "B": "Confidence(A→ AB)>=Confidence(AC→C)",
+    "C": "Confidence(AB→ C) >= Confidence(AC→ B)",
+    "D": "Confidence(AC→ B) = Confidence(A→ BC)",
+    "correct": "A"
+  },
+  {
+    "number": 95,
+    "question": "Giả sử ta có các tập mục thường xuyên {A,B}, {A,C}, {B,D} chứa 2-item. Sử dụng thuật toán Apriori để ghép các tập mục có 2-item thành các tập mục có 3-item, các ứng viên sinh ra có 3-item là:",
+    "A": "{A, B, C}, {B, C, D}",
+    "B": "{A, B, C}, {A, B, D}, {A, B, C, D}",
+    "C": "{A, B, C}, {C, B, D}",
+    "D": "{A, B, C}, {A, B, D}",
+    "correct": "D"
+  },
+  {
+    "number": 96,
+    "question": "Trong thuật toán Apriori, tập mục chứa k-item được tạo ra bằng cách nào trong các cách sau:",
+    "A": "Lấy ngẫu nhiên k item sau đó ghép lại với nhau.",
+    "B": "Sinh mọi tập con có k item từ các item có trong cơ sở dữ liệu giao dịch",
+    "C": "Tổ hợp k item từ các item có trong cơ sở dữ liệu giao dịch.",
+    "D": "Tạo ra từ tập chứa k-1 item bằng cách ghép 2 tập k-1 item với nhau với điều kiện là 2 tập k-1 item này phải có chung nhau k-2 item",
+    "correct": "D"
+  },
+  {
+    "number": 97,
+    "question": "Cho tập L3={abc, abd, ade, ace} là các tập mục thường xuyên chứa 3-item. Để tạo các ứng viên chứa 4-item abcd, ta cần ghép các tập chứa 3-item nào với nhau?",
+    "A": "abc và ade",
+    "B": "abc và ace",
+    "C": "abc và abd",
+    "D": "abd và ade",
+    "correct": "C"
+  },
+  {
+    "number": 98,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào không thỏa mãn điều kiện để bài:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453321.png",
+    "A": "BA → E",
+    "B": "BC → E",
+    "C": "C → E",
+    "D": "B → C",
+    "correct": "A"
+  },
+  {
+    "number": 99,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào có độ tin cậy = 100%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453336.png",
+    "A": "B → E",
+    "B": "AB → C",
+    "C": "A → D",
+    "D": "C → E",
+    "correct": "A"
+  },
+  {
+    "number": 100,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Luật kết hợp nào có độ tin cậy = 75%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453361.png",
+    "A": "C → E",
+    "B": "A → D",
+    "C": "B → CE",
+    "D": "AB → C",
+    "correct": "C"
+  },
+  {
+    "number": 101,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là 50%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453371.png",
+    "A": "{A, C, D}",
+    "B": "{A, C}",
+    "C": "{B, C, D}",
+    "D": "{A, E}",
+    "correct": "B"
+  },
+  {
+    "number": 102,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên có độ hỗ trợ cao nhất:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453382.png",
+    "A": "{A, C, D}",
+    "B": "{A, E}",
+    "C": "{B, C, D}",
+    "D": "{B, E}",
+    "correct": "D"
+  },
+  {
+    "number": 103,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là 100%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453393.png",
+    "A": "{B, E}",
+    "B": "Không có tập nào",
+    "C": "{A, E}",
+    "D": "{A, C, D}",
+    "correct": "B"
+  },
+  {
+    "number": 104,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là 25%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453404.png",
+    "A": "{A, C, D}",
+    "B": "{E, B}",
+    "C": "{A, C}",
+    "D": "{B, C}",
+    "correct": "A"
+  },
+  {
+    "number": 105,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%. Các luật kết hợp nào có độ tin cậy = 100%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453429.png",
+    "A": "(BC → E, B → E)",
+    "B": "AC → E",
+    "C": "B → C",
+    "D": "A → D",
+    "correct": "A"
+  },
+  {
+    "number": 106,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori, sau lần duyệt thứ nhất, các danh sách L1 chứa các tập mục thường xuyên có 1-item được tạo ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453440.png",
+    "A": "L1={A}, {B}, {C}, {D}",
+    "B": "L1={A}, {B}, {C}, {E}",
+    "C": "L1={A}, {B}, {D}, {E}",
+    "D": "L1={A}, {D}, {C}",
+    "correct": "B"
+  },
+  {
+    "number": 107,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Tập nào là tập mục thường xuyên với độ hỗ trợ là = 70%:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453469.png",
+    "A": "{B, C, D}",
+    "B": "Không có tập nào",
+    "C": "{A, E}",
+    "D": "{A, C, D}",
+    "correct": "B"
+  },
+  {
+    "number": 108,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori để tìm các tập mục thường xuyên, số lần duyệt CSDL là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221502_1767453479.png",
+    "A": "3 lần",
+    "B": "1 lần",
+    "C": "4 lần",
+    "D": "2 lần",
+    "correct": "A"
+  },
+  {
+    "number": 109,
+    "question": "Cho FP-Tree như hình vẽ, mũi tên nét đứt biểu thị cho:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221817_1767453516.png",
+    "A": "Hướng để duyệt cây",
+    "B": "Đường đi trên cây",
+    "C": "Nút sinh ra sau trỏ vào nút cùng tên sinh ra trước",
+    "D": "Con trỏ xuất phát từ bảng đầu mục, trỏ vào nút sinh ra đầu tiên có cùng tên. Nút sinh ra sau có con trỏ từ nút cùng tên sinh ra ngay trước đó trỏ vào",
+    "correct": "D"
+  },
+  {
+    "number": 110,
+    "question": "Cho FP-Tree như hình vẽ, cơ sở điều kiện của nút P là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221817_1767453532.png",
+    "A": "{f:2, c:2, a:2, m:2, p:2} và {c:1, b:1, p:1}",
+    "B": "{f:2, c:2, a:2, m:2} và {c:1, b:1}",
+    "C": "{f:4, c:3, a:3, m:2}",
+    "D": "{f:3, c:3, a:3, m:2}",
+    "correct": "B"
+  },
+  {
+    "number": 111,
+    "question": "Cho FP-Tree như hình vẽ, có số điều kiện của nút M là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221817_1767453543.png",
+    "A": "{f:2, c:2, a:2}, {f:1, c:1, a:1, b:1}",
+    "B": "{f:4, c:4, a:3}, {f:4, c:3, a:3, b:1}",
+    "C": "{f:2, c:2, a:2, m:2}, {f:1, c:1, a:1, b:1, m:1}",
+    "D": "{f:2, c:2, a:2, m:2, p:2}, {c:1, b:1, p:1}",
+    "correct": "A"
+  },
+  {
+    "number": 112,
+    "question": "Cho FP-Tree như hình vẽ, có số điều kiện của nút a là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221817_1767453554.png",
+    "A": "{f:4, c:3, a:3}",
+    "B": "{f:4, c:3}",
+    "C": "{f:3, c:3, a:3}",
+    "D": "{f:3, c:3}",
+    "correct": "D"
+  },
+  {
+    "number": 113,
+    "question": "Khẳng định nào sau đây là sai:",
+    "A": "FP-Tree là cây tổng quát",
+    "B": "Khi thêm 1 giao dịch vào FP-Tree đều phải thêm bắt đầu từ gốc.",
+    "C": "FP-Tree là cây nhị phân",
+    "D": "Bảng đầu mục – Header Table dùng để lưu 3 thông tin: Tên item, Số lượng item đó xuất hiện trong CSDL giao dịch và Con trỏ dùng để trỏ đến nút cùng tên được sinh ra đầu tiên",
+    "correct": "C"
+  },
+  {
+    "number": 114,
+    "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund='No', MarSt = 'Married', TaxInc='80K' thì kết luận có giá trị gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221919_1767453580.png",
+    "A": "Yes",
+    "B": "Thiếu thông tin để kết luận",
+    "C": "Không phân lớp được",
+    "D": "No",
+    "correct": "D"
+  },
+  {
+    "number": 115,
+    "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund='Yes', MarSt = 'Married', TaxInc='40K' thì kết luận có giá trị gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221919_1767453593.png",
+    "A": "Yes",
+    "B": "Thiếu thông tin để kết luận",
+    "C": "Không phân lớp được",
+    "D": "No",
+    "correct": "D"
+  },
+  {
+    "number": 116,
+    "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund='No', MarSt = 'Single', TaxInc='140K' thì kết luận có giá trị gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221919_1767453603.png",
+    "A": "Không phân lớp được",
+    "B": "No",
+    "C": "Thiếu thông tin để kết luận",
+    "D": "Yes",
+    "correct": "D"
+  },
+  {
+    "number": 117,
+    "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund='No', MarSt = 'Single', TaxInc='80K' thì kết luận có giá trị gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221919_1767453615.png",
+    "A": "Không phân lớp được",
+    "B": "No",
+    "C": "Yes",
+    "D": "Married",
+    "correct": "C"
+  },
+  {
+    "number": 118,
+    "question": "Cho cây quyết định như hình vẽ. Có bao nhiêu luật sinh ra từ cây quyết định trên:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-221919_1767453643.png",
+    "A": "4 luật",
+    "B": "1 luật",
+    "C": "2 luật",
+    "D": "Nhiều luật",
+    "correct": "A"
+  },
+  {
+    "number": 119,
+    "question": "Có thể sử dụng phân lớp dựa trên mạng Nơron nhân tạo. Vậy mạng Nơron nhân tạo là gì?",
+    "A": "Là mạng Nơron do con người tạo ra",
+    "B": "Là một phương pháp để phân loại Gen của các loài sinh vật",
+    "C": "Là mô hình toán học mô phỏng theo mạng Nơron sinh học để giải quyết các bài toán",
+    "D": "Là mạng máy tính có tốc độ truyền thông cao",
+    "correct": "C"
+  },
+  {
+    "number": 120,
+    "question": "Cho tập ví dụ học như bảng. Entropy của kết luận C= Play Ball là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453664.png",
+    "A": "Entropy(C)=1",
+    "B": "Entropy(C)=6",
+    "C": "Entropy(C)=3",
+    "D": "Entropy(C)=0.5",
+    "correct": "A"
+  },
+  {
+    "number": 121,
+    "question": "Cho tập ví dụ học như bảng. Entropy của thuộc tính Outlook = 'Sunny' là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453693.png",
+    "A": "Giá trị khác",
+    "B": "Entropy(Outlook = 'Sunny')=1",
+    "C": "Entropy(Outlook = 'Sunny')=0.5",
+    "D": "Entropy(Outlook = 'Sunny')=0",
+    "correct": "A"
+  },
+  {
+    "number": 122,
+    "question": "Cho tập ví dụ học như bảng. Entropy của thuộc tính Outlook là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453703.png",
+    "A": "Entropy(Outlook)=0",
+    "B": "Giá trị khác",
+    "C": "Entropy(Outlook)=1",
+    "D": "Entropy(Outlook)=0.5",
+    "correct": "B"
+  },
+  {
+    "number": 123,
+    "question": "Cho tập ví dụ học như bảng. P(Play Ball= 'Yes' | Outlook='Overcast') là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453715.png",
+    "A": "1/3",
+    "B": "Giá trị khác",
+    "C": "2/3",
+    "D": "0/3",
+    "correct": "C"
+  },
+  {
+    "number": 124,
+    "question": "Cho tập ví dụ học như bảng. P(Play Ball= 'No' | Outlook='Overcast') là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453727.png",
+    "A": "2/3",
+    "B": "Giá trị khác",
+    "C": "0/3",
+    "D": "1/3",
+    "correct": "C"
+  },
+  {
+    "number": 125,
+    "question": "Cho tập ví dụ học như bảng. P(Play Ball= 'No' | Wind ='Weak') là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453739.png",
+    "A": "2/3",
+    "B": "1/3",
+    "C": "0/3",
+    "D": "Giá trị khác",
+    "correct": "A"
+  },
+  {
+    "number": 126,
+    "question": "Cho tập ví dụ học như bảng. P(Play Ball= 'No') là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453752.png",
+    "A": "Giá trị khác",
+    "B": "1/3",
+    "C": "0/3",
+    "D": "1/2",
+    "correct": "D"
+  },
+  {
+    "number": 127,
+    "question": "Cho tập ví dụ học như bảng. P(Wind= 'Weak') là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222045_1767453764.png",
+    "A": "2/6",
+    "B": "Giá trị khác",
+    "C": "3/6",
+    "D": "4/6",
+    "correct": "D"
+  },
+  {
+    "number": 128,
+    "question": "Độ phân biệt (độ lộn xộn) của kết luận C với thuộc tính A được tính theo công thức:",
+    "A": "Gain(C,A)=Entropy(A)-Entropy(C)",
+    "B": "Gain(C,A)=Entropy(C)+Entropy(A)",
+    "C": "Gain(C,A)=Entropy(C)-Entropy(A)",
+    "D": "Gain(C,A)=Entropy(C)Entropy(A)",
+    "correct": "C"
+  },
+  {
+    "number": 129,
+    "question": "Kết luận nào trong các kết luận sau là sai:",
+    "A": "Thuật toán Quilan chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định",
+    "B": "Độ phân biệt (độ lộn xộn) của một thuộc tính với kết luận C cao nhất thì Entropy của nó thấp nhất",
+    "C": "Entropy là một số biến thiên trong đoạn [0,1].",
+    "D": "Thuật toán học khái niệm CLS chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định",
+    "correct": "A"
+  },
+  {
+    "number": 130,
+    "question": "Kết luận C gồm 2 giá trị Yes và No. Entropy(C) = 1 nói lên điều gì:",
+    "A": "Số kết luận 'Yes' =0",
+    "B": "Không kết luận được điều gì",
+    "C": "Số kết luận 'Yes'=Số kết luận 'No'",
+    "D": "Số kết luận 'No' =0",
+    "correct": "C"
+  },
+  {
+    "number": 131,
+    "question": "Kết luận C gồm 2 giá trị Yes và No. Entropy(C) = 0 nói lên điều gì:",
+    "A": "Số kết luận 'Yes' = Số kết luận 'No'",
+    "B": "Số kết luận 'Yes'=0 hoặc Số kết luận 'No'=0",
+    "C": "Không kết luận được điều gì",
+    "D": "Số kết luận 'No' =1 và Số kết luận 'Yes' = 1",
+    "correct": "B"
+  },
+  {
+    "number": 132,
+    "question": "Khi sử dụng thuật toán Quilan để xây dựng cây quyết định. Tại mỗi bước của thuật toán ta chọn thuộc tính nào trong số các thuộc tính còn lại để làm gốc phân nhánh?",
+    "A": "Thuộc tính có độ phân biệt thấp nhất",
+    "B": "Thuộc tính có độ phân biệt cao nhất",
+    "C": "Thuộc tính có Entropy cao nhất",
+    "D": "Chọn ngẫu nhiên",
+    "correct": "B"
+  },
+  {
+    "number": 133,
+    "question": "Khi sử dụng thuật toán CLS (Concept Learning System) để xây dựng cây quyết định. Tại mỗi bước của thuật toán ta chọn thuộc tính nào trong số các thuộc tính còn lại để làm gốc phân nhánh?",
+    "A": "Thuộc tính có độ phân biệt cao nhất",
+    "B": "Chọn ngẫu nhiên",
+    "C": "Thuộc tính có độ phân biệt thấp nhất",
+    "D": "Thuộc tính có Entropy cao nhất",
+    "correct": "B"
+  },
+  {
+    "number": 134,
+    "question": "Entropy là một đại lượng có miền giá trị là:",
+    "A": "[0 ; 1]",
+    "B": "(0 ; 1)",
+    "C": "Miền giá trị là tập số nguyên dương",
+    "D": "Miền giá trị là tập số thực dương",
+    "correct": "A"
+  },
+  {
+    "number": 135,
+    "question": "Thuật toán Quilan là thuật toán dùng để:",
+    "A": "Xây dựng cây quyết định",
+    "B": "Tìm độ phân biệt của các thuộc tính",
+    "C": "Giúp ta tìm ra 1 thuộc tính làm gốc cây quyết định",
+    "D": "Tìm các luật",
+    "correct": "A"
+  },
+  {
+    "number": 136,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 1 thuộc tính:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222253_1767453805.png",
+    "A": "2 tổ hợp",
+    "B": "6 tổ hợp",
+    "C": "5 tổ hợp",
+    "D": "4 tổ hợp",
+    "correct": "D"
+  },
+  {
+    "number": 137,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 2 thuộc tính phân biệt:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222253_1767453822.png",
+    "A": "4 tổ hợp",
+    "B": "6 tổ hợp",
+    "C": "5 tổ hợp",
+    "D": "2 tổ hợp",
+    "correct": "B"
+  },
+  {
+    "number": 138,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 3 thuộc tính phân biệt:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222253_1767453833.png",
+    "A": "1 tổ hợp",
+    "B": "2 tổ hợp",
+    "C": "6 tổ hợp",
+    "D": "4 tổ hợp",
+    "correct": "D"
+  },
+  {
+    "number": 139,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 4 thuộc tính phân biệt:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222253_1767453844.png",
+    "A": "6 tổ hợp",
+    "B": "4 tổ hợp",
+    "C": "2 tổ hợp",
+    "D": "1 tổ hợp",
+    "correct": "D"
+  },
+  {
+    "number": 140,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='No', xét tổ hợp 1 thuộc tính. Tổ hợp thuộc tính nào là tổ hợp lớn nhất:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453903.png",
+    "A": "Humidity='High'",
+    "B": "Wind='Weak'",
+    "C": "Outlook='Sunny'",
+    "D": "Humidity='Normal",
+    "correct": "A"
+  },
+  {
+    "number": 141,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='No' ta tìm được bao nhiêu luật:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453914.png",
+    "A": "4 luật",
+    "B": "1 luật",
+    "C": "2 luật",
+    "D": "3 luật",
+    "correct": "C"
+  },
+  {
+    "number": 142,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='No' ta tìm được các luật sau:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453925.png",
+    "A": "If Humidity='High' Then Play Ball = 'No'",
+    "B": "If Humidity='High' Then Play Ball = 'No' và If Outlook = 'Rain' Then Play Ball = 'No'",
+    "C": "If Outlook='Sunny' Then Play Ball = 'No' và If Wind = 'Strong' Then Play Ball = 'No'",
+    "D": "If Humidity='Normal' Then Play Ball = 'No' và If Outlook = 'Rain' Then Play Ball = 'No'",
+    "correct": "B"
+  },
+  {
+    "number": 143,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='Yes' ta tìm được các luật sau:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453937.png",
+    "A": "If Humidity='Normal' Then Play Ball = 'Yes'",
+    "B": "If Outlook='Overcast' Then Play Ball = 'No' và If Outlook = 'Sunny' and Temperature ='Cold' Then Play Ball = 'Yes'",
+    "C": "If Humidity='Weak' Then Play Ball = 'Yes' và If Outlook = 'Overcast' Then Play Ball = 'Yes'",
+    "D": "If Outlook='Sunny' Then Play Ball = 'Yes' và If Wind = 'Strong' Then Play Ball = 'Yes'",
+    "correct": "B"
+  },
+  {
+    "number": 144,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='Yes' ta tìm được mấy luật:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453949.png",
+    "A": "3 luật",
+    "B": "0 luật",
+    "C": "1 luật",
+    "D": "2 luật",
+    "correct": "D"
+  },
+  {
+    "number": 145,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Tập ví dụ học trên sinh ra ít nhất mấy luật:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453959.png",
+    "A": "4 luật",
+    "B": "2 luật",
+    "C": "6 luật",
+    "D": "3 luật",
+    "correct": "A"
+  },
+  {
+    "number": 146,
+    "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball='Yes', xét tổ hợp 1 thuộc tính. Tổ hợp thuộc tính nào là tổ hợp lớn nhất:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222434_1767453982.png",
+    "A": "Humidity='Normal",
+    "B": "Outlook='Overcast'",
+    "C": "Wind='Weak'",
+    "D": "Outlook='Sunny'",
+    "correct": "B"
+  },
+  {
+    "number": 147,
+    "question": "Độ đo 'gần gũi' là gì ?",
+    "A": "Khoảng cách giữa 2 phần tử trong không gian",
+    "B": "Độ đo giữa 2 phần tử bất kỳ",
+    "C": "Độ đo sử dụng trong Data Mining để phân cụm dữ liệu",
+    "D": "Đây là một độ đo chỉ ra mức độ tương tự hay không tương tự giữa hai vector đặc trưng",
+    "correct": "D"
+  },
+  {
+    "number": 148,
+    "question": "Độ đo 'gần gũi' gồm có:",
+    "A": "Độ đo khoảng cách và độ đo tình cảm",
+    "B": "Độ đo Oclit và độ đo phi Oclit",
+    "C": "Độ đo tương tự và độ đo khoảng cách trong không gian 2 chiều",
+    "D": "Độ đo tương tự và độ đo không tương tự",
+    "correct": "D"
+  },
+  {
+    "number": 149,
+    "question": "Độ đo khoảng cách trong không gian Oclit là độ đo:",
+    "A": "Độ đo tương tự",
+    "B": "Độ đo không tương tự",
+    "C": "Độ đo giữa 2 đối tượng cùng loại",
+    "D": "Độ đo giữa 2 đối tượng khác loại",
+    "correct": "B"
+  },
+  {
+    "number": 150,
+    "question": "Cho 2 điểm trong mặt phẳng toạ độ Oxy, cho 2 điểm A(x1, y1), B(x2, y2). Khoảng cách Oclit giữa 2 điểm này là:",
+    "A": "Công thức khác",
+    "B": "d=x1x2+y7y2",
+    "C": "d=sqrt(sqr(x1+x2)+sqr(y1+y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn.",
+    "D": "d=sqrt(sqr(x1-x2)+sqr(y1-y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn.",
+    "correct": "D"
+  },
+  {
+    "number": 151,
+    "question": "Cho hai điểm A(0,1), B(4, 4). Sử dụng độ đo khoảng cách Oclit thì khoảng cách giữa 2 điểm là:",
+    "A": "d(A,B)=3",
+    "B": "d(A,B)=5",
+    "C": "d(A,B)=1",
+    "D": "d(A,B)=4",
+    "correct": "B"
+  },
+  {
+    "number": 152,
+    "question": "Cho tập C={x1, x2,...xk} gồm k phần tử, mỗi phần tử là một vector trong không gian N chiều. Vector trung bình mC của tập C là một vector trong không gian N chiều được định nghĩa là:",
+    "A": "mC=(x1+x2+...+xk)/N",
+    "B": "mC=(x1+x2+...+xk)",
+    "C": "mC=(x1+x2+...+xk)/k",
+    "D": "mC=(x1+x2+...+xk)/k*N",
+    "correct": "C"
+  },
+  {
+    "number": 153,
+    "question": "Trong thuật toán phân cụm k-mean, sau khi chọn được k điểm làm tâm, phần tử x sẽ được gán vào cụm C sao cho:",
+    "A": "Khoảng cách từ x đến tâm cụm C bằng k",
+    "B": "Khoảng cách từ x đến tâm cụm C là lớn nhất",
+    "C": "Khoảng cách từ x đến tâm cụm C là nhỏ nhất",
+    "D": "Khoảng cách từ x đến tâm cụm C bằng 0",
+    "correct": "C"
+  },
+  {
+    "number": 154,
+    "question": "Trong thuật toán k-mean, sau khi gán các đối tượng vào k cụm cần phải:",
+    "A": "Trộn các cụm lại với nhau để số cụm sinh ra là ít nhất",
+    "B": "Tính lại tâm của các cụm",
+    "C": "Tính khoảng cách giữa các phần tử trong cụm",
+    "D": "Tìm một số phần tử đại diện của cụm",
+    "correct": "B"
+  },
+  {
+    "number": 155,
+    "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4). Sử dụng thuật toán phân cụm k-mean để chia 4 điểm vào 2 cụm. Kết quả phân cụm là:",
+    "A": "C1={A, C} ; C2={B, D}",
+    "B": "C1={A, B, C} ; C2={D}",
+    "C": "C1={A, B} ; C2={C, D}",
+    "D": "C1={A, B, D} ; C2={C}",
+    "correct": "C"
+  },
+  {
+    "number": 156,
+    "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4), E( 1, 0). Sử dụng thuật toán phân cụm k-mean để chia 5 điểm vào 2 cụm. Kết quả phân cụm là:",
+    "A": "C1={A, B, E} ; C2={C, D}",
+    "B": "C1={A, C, E} ; C2={B, D}",
+    "C": "C1={A, B, C} ; C2={D, E}",
+    "D": "C1={A, B, D} ; C2={C, E}",
+    "correct": "A"
+  },
+  {
+    "number": 157,
+    "question": "Cho cụm C gồm các điểm A(1, 1), B(2, 1), C(3,1). Giả sử đại diện của cụm là một điểm (vector trung bình). Vector trung bình của cụm là:",
+    "A": "mC = {2 ; 1}",
+    "B": "mC = {2.5 ; 1.5}",
+    "C": "mC={0 ; 0}",
+    "D": "mC = {2 ; 0}",
+    "correct": "A"
+  },
+  {
+    "number": 158,
+    "question": "Cho cụm C gồm các điểm A(1, 1), B(2, 4), C(6,1). Giả sử tâm của cụm là vector trung bình. Tâm của cụm là:",
+    "A": "mC=(6 ; 1)",
+    "B": "mC = (3 ; 2)",
+    "C": "mC = (2.5 ;1.5)",
+    "D": "mC = (2 ; 3)",
+    "correct": "B"
+  },
+  {
+    "number": 159,
+    "question": "k-Mean phù hợp với các cụm có hình dạng nào sau đây:",
+    "A": "Các cụm có các điểm phân bố ngẫu nhiên",
+    "B": "Cụm dài và mảnh",
+    "C": "Hình dạng bất kỳ",
+    "D": "Dạng hình cầu",
+    "correct": "D"
+  },
+  {
+    "number": 160,
+    "question": "Phát biểu nào sau đây không là nhược điểm của thuật toán K-mean:",
+    "A": "Khó phát hiện các loại cụm có hình dạng phức tạp và nhất là các dạng cụm không lồi",
+    "B": "Cần phải xác định trước số cụm k",
+    "C": "Thuật toán khó cài đặt",
+    "D": "Không đảm bảo đạt được tối ưu toàn cục",
+    "correct": "C"
+  },
+  {
+    "number": 161,
+    "question": "Thuật toán phân cụm k-mean dừng khi:",
+    "A": "Tùy theo yêu cầu của người dùng",
+    "B": "Khi tất cả các phần tử đã được gán vào k cụm",
+    "C": "không thể gán (hoặc gán lại) từng điểm vào cụm khác",
+    "D": "Số cụm sinh ra là k",
+    "correct": "C"
+  },
+  {
+    "number": 162,
+    "question": "Hãy chọn phát biểu sai trong các phát biểu sau đây về thuật toán phân cụm k-mean:",
+    "A": "Phụ thuộc vào thứ tự các phần tử đưa vào phân cụm",
+    "B": "Cần phải xác định trước số cụm cần sinh ra",
+    "C": "Vector được chọn làm tâm của mỗi cụm là vector trung bình của cụm đó",
+    "D": "k-mean phù hợp với các cụm có dạng hình cầu",
+    "correct": "A"
+  },
+  {
+    "number": 163,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa cụm C và x3 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222920_1767454185.png",
+    "A": "bằng 9",
+    "B": "bằng 3",
+    "C": "bằng 2",
+    "D": "bằng 0",
+    "correct": "C"
+  },
+  {
+    "number": 164,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa x3 và x4 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222920_1767454207.png",
+    "A": "bằng 9",
+    "B": "bằng 0",
+    "C": "bằng 3",
+    "D": "bằng 2",
+    "correct": "C"
+  },
+  {
+    "number": 165,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa cụm C và x3 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-222920_1767454221.png",
+    "A": "bằng 1",
+    "B": "bằng 9",
+    "C": "bằng 2",
+    "D": "bằng 3",
+    "correct": "B"
+  },
+  {
+    "number": 166,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 3.5, các cụm sinh ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223024_1767454243.png",
+    "A": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}",
+    "B": "C1={x1, x2, x3, x4} ; C2={x5}",
+    "C": "C1={x1, x2} ; C2={x3, x4, x5}",
+    "D": "C1={x1, x2, x3} ; C2={x4, x5}",
+    "correct": "B"
+  },
+  {
+    "number": 167,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 2.5, các cụm sinh ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223024_1767454264.png",
+    "A": "C1={x1, x2, x3} ; C2={x4} ; C3={x5}",
+    "B": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}",
+    "C": "C1={x1, x2, x3} ; C2={x4, x5}",
+    "D": "C1={x1, x2} ; C2={x3, x4, x5}",
+    "correct": "A"
+  },
+  {
+    "number": 168,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 1.5, các cụm sinh ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223024_1767454277.png",
+    "A": "C1={x1, x2} ; C2={x3, x4} ; C4={x5}",
+    "B": "C1={x1} ; C2={x2} ; C3={x4, x5} ; C4={x3}",
+    "C": "C1={x1, x2} ; C2={x3} ; C3={x4} ; C4={x5}",
+    "D": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}",
+    "correct": "C"
+  },
+  {
+    "number": 169,
+    "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 5, các cụm sinh ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223024_1767454288.png",
+    "A": "C1={x1} ; C2={x2} ; C3={x4}; C4={x4} ; C5={x5}",
+    "B": "C1={x1, x2} ; C2={x3, x4} ; C4={ x5 }",
+    "C": "C1={x1, x2, x3, x4, x5}",
+    "D": "C1={x1, x2} ; C2={x3, x4, x5}",
+    "correct": "C"
+  },
+  {
+    "number": 170,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa x3 và x4 bằng bao nhiêu:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223142_1767454325.png",
+    "A": "bằng 9",
+    "B": "bằng 2",
+    "C": "bằng 1",
+    "D": "bằng 3",
+    "correct": "D"
+  },
+  {
+    "number": 171,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, ma trận không tương tự P1 sinh ra là ma trận cấp mấy:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223142_1767454343.png",
+    "A": "cấp 3",
+    "B": "cấp 1",
+    "C": "cấp 5",
+    "D": "cấp 4",
+    "correct": "D"
+  },
+  {
+    "number": 172,
+    "question": "Kết quả của quá trình phân cụm phân cấp là:",
+    "A": "Một cây nhị phân biểu diễn quá trình gom cụm",
+    "B": "k cụm được sinh ra, với k cho trước",
+    "C": "Một danh sách các cụm",
+    "D": "Một sơ đồ ngưỡng tương tự (hoặc không tương tự).",
+    "correct": "D"
+  },
+  {
+    "number": 173,
+    "question": "Chọn phát biểu sai trong các phát biểu sau:",
+    "A": "Single Linkage, Complete Linkage là 2 trường hợp đặc biệt của thuật toán phân cấp",
+    "B": "Cắt sơ đồ ngưỡng tương tự hoặc không tương tự tại một ngưỡng nào đó, ta sẽ được danh sách các cụm",
+    "C": "Kết quả phân cụm phụ thuộc vào việc chọn đặc trưng, chọn độ đo gần gũi, chọn đại diện của cụm và chọn thuật toán phân cụm",
+    "D": "Thuật toán phân cụm phân cấp phụ thuộc vào trình tự đưa các phần tử vào phân cụm",
+    "correct": "D"
+  },
+  {
+    "number": 174,
+    "question": "Thuật toán Apriori : Ghép 2 tập mục có 3-items với nhau để được tập mục có 4-item. Các tập mục nào có thể ghép được với nhau :",
+    "A": "L1={abc}, L2={abd}",
+    "B": "L1={abc}, L2={ebd}",
+    "C": "L1={abc}, L2={ae0}",
+    "D": "L1={abc}, L2={acd}",
+    "correct": "A"
+  },
+  {
+    "number": 175,
+    "question": "Thuật toán Apriori: Ghép 2 tập mục có 4-items với nhau, ta sẽ được tập mục có bao nhiêu item:",
+    "A": "5-items",
+    "B": "6-items",
+    "C": "7-items",
+    "D": "8-items",
+    "correct": "A"
+  },
+  {
+    "number": 176,
+    "question": "Thuật toán Apriori: Cho 2 tập mục L1={abcd}, L2={abck}. Ghép L1 và L2 với nhau thành tập mục L, ta được tập mục nào sau đây?",
+    "A": "L={abc}",
+    "B": "L={dk}",
+    "C": "L={abcdk}",
+    "D": "L={abck}",
+    "correct": "C"
+  },
+  {
+    "number": 177,
+    "question": "Cho tập mục thường xuyên L={ABCDE}, giả sử tất cả các luật kết hợp sinh ra đều thỏa mãn điều kiện, hỏi có bao nhiêu luật kết hợp được sinh ra?",
+    "A": "Có 20 luật",
+    "B": "Có 5 luật",
+    "C": "Có 30 luật",
+    "D": "Có 32 luật",
+    "correct": "C"
+  },
+  {
+    "number": 178,
+    "question": "FP-Tree: Có 2 đường đi từ gốc tới nút p là: abcd:2 và abce:2. Cây điều kiện FP của nút p là:",
+    "A": "{abcde:4}|p",
+    "B": "{de:4}|p",
+    "C": "{abc:2}|p",
+    "D": "{abc:4}|p",
+    "correct": "D"
+  },
+  {
+    "number": 179,
+    "question": "Cho các điểm A(1,1), B(2,1), C(4,3), D(5,4), E(0,0). Sử dụng thuật toán phân cụm k-mean để chia 5 điểm vào 2 cụm. Kết quả phân cụm là:",
+    "A": "C1={A,B} ; C2={C,D}",
+    "B": "C1={A,B,E} ; C2={C,D,E}",
+    "C": "C1={A,E} ; C2={B,C,D}",
+    "D": "C1={A,B,E} ; C2={C,D}",
+    "correct": "D"
+  },
+  {
+    "number": 180,
+    "question": "Cho các điểm A(1,1), B(2,1), C(4,3), D(5,4), E(0,0). Sử dụng thuật toán phân cụm k-mean để chia 5 điểm vào 2 cụm. Cụm C1 được hình thành gồm 3 phần tử A, B, E. Vector trung bình (trọng tâm) của cụm là:",
+    "A": "mC1=(1, 2)",
+    "B": "mC1=(1, 2/3)",
+    "C": "mC1=(0, 2/3)",
+    "D": "mC1=(1, 3)",
+    "correct": "B"
+  },
+  {
+    "number": 181,
+    "question": "Đường kính của cụm được định nghĩa là khoảng cách giữa 2 phần tử xa nhau nhất trong cùng 1 cụm. Cho 1 cụm gồm các phần tử C={x1, x2, x3, x4} với x1(10,0), x2(1,0), x3(6,0), x4(4,0)",
+    "A": "d=10",
+    "B": "d=8",
+    "C": "d=9",
+    "D": "d=2",
+    "correct": "C"
+  },
+  {
+    "number": 182,
+    "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2 sao khoảng cách giữa x và y là lớn nhất. Cho 2 cụm C1={x1,x2}, C2={x3,x4,x5}, với x1(0,0), x2(1,0), x3(6,0), x4(4,0), x5(3,0), khoảng cách giữa 2 cụm này là:",
+    "A": "d=6",
+    "B": "d=2",
+    "C": "d=4",
+    "D": "d=1",
+    "correct": "A"
+  },
+  {
+    "number": 183,
+    "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2 sao khoảng cách giữa x và y là bé nhất. Cho 2 cụm C1={x1,x2}, C2={x3,x4,x5}, với x1(0,0), x2(1,0), x3(6,0), x4(4,0), x5(3,0), khoảng cách giữa 2 cụm này là:",
+    "A": "d=6",
+    "B": "d=2",
+    "C": "d=4",
+    "D": "d=1",
+    "correct": "B"
+  },
+  {
+    "number": 184,
+    "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là giá trị trung bình của mọi khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2. Cho 2 cụm C1={x1,x2}, C2={x3,x4}, với x1(0,0), x2(1,0), x3(6,0), x4(4,0), khoảng cách giữa 2 cụm này là:",
+    "A": "d=1.5",
+    "B": "d=4.5",
+    "C": "d=6.0",
+    "D": "d=4.0",
+    "correct": "B"
+  },
+  {
+    "number": 185,
+    "question": "Cho tập dữ liệu gồm m phần tử, mỗi phần tử là một vector trong không gian n chiều, cần phân tập này thành k cụm theo thuật toán k-mean. Điều kiện nào sau đây phải thỏa mãn trong mối quan hệ giữa m, n và k",
+    "A": "m=k+n",
+    "B": "m>=k",
+    "C": "m < k",
+    "D": "k>m+n",
+    "correct": "B"
+  },
+  {
+    "number": 186,
+    "question": "Trong thuật toán liên kết đơn sử dụng ma trận, cho ma trận không tương tự P0 cấp 5 × 5. Khi 2 cụm được trộn với nhau thành 1 cụm thì ma trận P1 có cấp là bao nhiêu?",
+    "A": "Cấp 2 × 2",
+    "B": "Cấp 4 × 4",
+    "C": "Cấp 3 × 3",
+    "D": "Cấp 5 × 5",
+    "correct": "B"
+  },
+  {
+    "number": 187,
+    "question": "Trong thuật toán liên kết đơn sử dụng ma trận, ở một bước nào đó tập dữ liệu đang phân thành 4 cụm, vậy cần xây dựng ma trận không tương tự cấp mấy?",
+    "A": "Cấp 5 × 5",
+    "B": "Cấp 4 × 4",
+    "C": "Cấp 3 × 3",
+    "D": "Cấp 2 × 2",
+    "correct": "B"
+  },
+  {
+    "number": 188,
+    "question": "Hoveland và Hind giới thiệu thuật toán CLS lần đầu tiên vào năm bao nhiêu?",
+    "A": "Năm 70 của thế kỷ XX",
+    "B": "Năm 50 của thế kỷ XX",
+    "C": "Năm 40 của thế kỷ XX",
+    "D": "Năm 60 của thế kỷ XX",
+    "correct": "B"
+  },
+  {
+    "number": 189,
+    "question": "Kết quả của thuật toán CLS là đưa ra cây quyết định dựa trên:",
+    "A": "Các ngày để quan tâm",
+    "B": "Các con số tính toán",
+    "C": "Các mẫu mô tả quyết định",
+    "D": "Tất cả đều sai",
+    "correct": "C"
+  },
+  {
+    "number": 190,
+    "question": "Thuật toán ID3 được cung cấp vào thời gian nào của thế kỷ XX?",
+    "A": "Thập niên 50",
+    "B": "Thập niên 60",
+    "C": "Thập niên 70",
+    "D": "Thập niên 90",
+    "correct": "C"
+  },
+  {
+    "number": 191,
+    "question": "Công thức để tính Information Gain của tập dữ liệu S và thuộc tính A là:",
+    "A": "Gain(S, A)=Entropy(A)-Info(A)",
+    "B": "Gain(S, A)=Info(A)+Entropy(A)",
+    "C": "Gain(S, A)=Entropy(S)-Entropy(A)",
+    "D": "Gain(S, A)=Entropy(A)-Entropy(S)",
+    "correct": "C"
+  },
+  {
+    "number": 192,
+    "question": "Missing Data là gì?",
+    "A": "Là tập các dữ liệu sử dụng để phân cụm",
+    "B": "Là tập dữ liệu bị thiếu",
+    "C": "Là tập dữ liệu bị nhiễu",
+    "D": "Là tập các dữ liệu chứa các thông tin hữu ích",
+    "correct": "B"
+  },
+  {
+    "number": 193,
+    "question": "Noisy Data là gì?",
+    "A": "Là tập dữ liệu bị thiếu",
+    "B": "Là tập các dữ liệu chứa các thông tin dư thừa",
+    "C": "Là tập dữ liệu bị nhiễu",
+    "D": "Là tập các dữ liệu không bị nhiễu",
+    "correct": "C"
+  },
+  {
+    "number": 194,
+    "question": "Với công thức tính Gain thông thường không phù hợp với tình huống nào?",
+    "A": "Không phù hợp với tập chỉ có duy nhất một mẫu",
+    "B": "Với các thuộc tính có rất nhiều giá trị",
+    "C": "Không phù hợp với ba thuộc tính",
+    "D": "Mọi trường hợp đều phù hợp",
+    "correct": "B"
+  },
+  {
+    "number": 195,
+    "question": "Tập dữ liệu S gồm các thuộc tính A, B, C, D. Gain(S, A)=0.3, Gain(S, B)=0.6, Gain(S, C)=0.14, Gain(S, D)=0.99. Thuộc tính nào được chọn để phân nhánh?",
+    "A": "Thuộc tính C",
+    "B": "Thuộc tính D",
+    "C": "Thuộc tính A",
+    "D": "Thuộc tính B",
+    "correct": "B"
+  },
+  {
+    "number": 196,
+    "question": "Tập dữ liệu S gồm các thuộc tính A, B, C, D. Entropy(A)=0.3, Entropy(B)=0.6, Entropy(C)=0.14, Entropy(D)=0.99. Thuộc tính nào được chọn để phân nhánh?",
+    "A": "Thuộc tính A",
+    "B": "Thuộc tính D",
+    "C": "Thuộc tính C",
+    "D": "Thuộc tính B",
+    "correct": "C"
+  },
+  {
+    "number": 197,
+    "question": "Tiến trình Khai phá tri thức – KDD gồm các bước như sau:",
+    "A": "Lựa chọn dữ liệu, khai phá dữ liệu, trình diễn dữ liệu",
+    "B": "Lựa chọn dữ liệu, chuyển dạng, khai phá dữ liệu, tiền xử lí dữ liệu, trình diễn dữ liệu",
+    "C": "Lựa chọn dữ liệu, tiền xử lí dữ liệu, chuyển dạng, khai phá dữ liệu, trình diễn dữ liệu",
+    "D": "Lựa chọn dữ liệu, khai phá dữ liệu, trình diễn dữ liệu tiền, xử lí dữ liệu",
+    "correct": "C"
+  },
+  {
+    "number": 198,
+    "question": "Sự bùng nổ của dữ liệu trong những năm gần đây có nhiều nguyên nhân, trong đó có những nguyên nhân sau (chọn đáp án đúng nhất):",
+    "A": "Khoa học kỹ thuật ngày càng tiến bộ, nguồn nhân lực ngày Công nghệ thông tin ngày càng đông, nhu cầu khai thác thông tin ngày càng nhiều",
+    "B": "Dữ liệu quảng cáo ngày càng nhiều, bùng nổ các mạng xã hội",
+    "C": "Thông tin thu thập từ việc nghiên cứu các hành tinh, thông tin chống không bố, thông tin quảng cáo ngày càng nhiều",
+    "D": "Công nghệ phần cứng phát triển mạnh, năng lực số hóa của con người ngày càng cao, bùng nổ công nghệ mạng, tác nhân tạo mới dữ liệu ngày càng nhiều",
+    "correct": "D"
+  },
+  {
+    "number": 199,
+    "question": "Data Integration là:",
+    "A": "Tích hợp thông tin khách hàng phục vụ quá trình Data Mining",
+    "B": "Cách kết hợp dữ liệu tìm được từ các nguồn dữ liệu khác nhau",
+    "C": "Phân chia dữ liệu phục vụ quá trình Data Mining",
+    "D": "Là bước thực hiện sau khi đã tìm kiếm tri thức mới từ dữ liệu",
+    "correct": "B"
+  },
+  {
+    "number": 200,
+    "question": "Phát biểu nào sai về \"Tiền xử lí dữ liệu\":",
+    "A": "Không có dữ liệu tốt, không thể có kết quả khai phá tốt",
+    "B": "Dữ liệu sau khi Tiền xử lí sẽ thành tri thức mới",
+    "C": "Phần lớn công việc xây dựng một kho dữ liệu là trích chọn, làm sạch và chuyển đổi dữ liệu – Bill Inmon",
+    "D": "Dữ liệu có chất lượng cao nếu như phù hợp với mục đích sử dụng trong điều hành, ra quyết định, và lập kế hoạch",
+    "correct": "B"
+  },
+  {
+    "number": 201,
+    "question": "Các bài toán chính trong \"Tiền xử lí dữ liệu\" là:",
+    "A": "Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rời rạc dữ liệu",
+    "B": "Phân lớp, Tìm luật kết hợp, Gom cụm",
+    "C": "Lựa chọn đặc trưng, Tìm thuật toán để Khai phá dữ liệu",
+    "D": "Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rút gọn dữ liệu, Rời rạc dữ liệu",
+    "correct": "D"
+  },
+  {
+    "number": 202,
+    "question": "Xếp thùng – Binning – là phương pháp rời rạc hóa đơn giản nhất. Phương pháp này gồm có:",
+    "A": "Xếp thùng theo chiều sâu và Xếp thùng làm trơn theo giá trị nhỏ nhất",
+    "B": "Phân hoạch cân bằng bể rộng Equal-width và Phân hoạch cân bằng theo chiều sâu Equal-depth",
+    "C": "Làm trơn theo biên phải và làm trơn theo biên trái",
+    "D": "Làm trơn theo giá trị lớn nhất và làm trơn theo giá trị nhỏ nhất",
+    "correct": "B"
+  },
+  {
+    "number": 203,
+    "question": "Phương pháp Xếp thùng – Binning là phương pháp:",
+    "A": "Sắp xếp dữ liệu tăng dần và chia vào các thùng, mỗi thùng có số phần tử tùy ý, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến",
+    "B": "Sắp xếp dữ liệu tăng dần và chia đều vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến",
+    "C": "Sắp xếp dữ liệu giảm dần và chia đều vào N thùng, loại bỏ các thùng không cần thiết",
+    "D": "Chia đều dữ liệu vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến",
+    "correct": "B"
+  },
+  {
+    "number": 204,
+    "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 24, 25, 26, 28, 29, 34. Chia tập dữ liệu trên thành 3 thùng. Kết quả chia thùng theo chiều sâu là:",
+    "A": "Bin 1: 4, 8, 9, 15; Bin 2: 21, 21, 24, 25; Bin 3: 26, 28, 29, 34",
+    "B": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34",
+    "C": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26",
+    "D": "Bin 1: 4, 8, 9, 15; Bin 2: 21, 24, 25, 26; Bin 3: 28, 29, 34",
+    "correct": "A"
+  },
+  {
+    "number": 205,
+    "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 24, 25, 26, 28, 29, 34. Chia tập dữ liệu trên thành 3 thùng theo chiều sâu. Kết quả chia thùng làm tròn theo trung bình là:",
+    "A": "Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29",
+    "B": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34",
+    "C": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26",
+    "D": "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29",
+    "correct": "A"
+  },
+  {
+    "number": 206,
+    "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 24, 25, 26, 28, 29, 34. Chia thành 3 thùng theo chiều sâu. Kết quả phương pháp chia thùng làm tròn theo biên là:",
+    "A": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34",
+    "B": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26",
+    "C": "Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29",
+    "D": "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29",
+    "correct": "A"
+  },
+  {
+    "number": 207,
+    "question": "Phương pháp xếp thùng phân hoạch cân bằng theo bề rộng là:",
+    "A": "Các phần tử có giá trị như nhau sẽ được xếp vào cùng 1 thùng",
+    "B": "Lựa chọn số phần tử ngẫu nhiên và xếp và N thùng",
+    "C": "Chia miền giá trị thành N đoạn có độ dài như nhau sẽ được xếp vào cùng 1 thùng",
+    "D": "Chia miền xác định thành N đoạn \"đều nhau về số lượng\" các đoạn có xấp xi số ví dụ mẫu",
+    "correct": "C"
+  },
+  {
+    "number": 208,
+    "question": "Trong quá trình Tiền xử lí dữ liệu người ta thường dùng một số phương pháp chuẩn hóa dữ liệu sau:",
+    "A": "Chuẩn hóa về dữ liệu văn bản, hình ảnh, âm thanh",
+    "B": "Min-Max, z-Score, Tỷ lệ thập phân – decimal scale",
+    "C": "Đưa về hệ đếm thập phân, Hệ nhị phân, hệ Hecxa",
+    "D": "2NF, 3NF, BCNF",
+    "correct": "B"
+  },
+  {
+    "number": 209,
+    "question": "Một số chiến lược rút gọn dữ liệu là:",
+    "A": "Tập hợp khối dữ liệu, Giảm đa chiều – loại bỏ thuộc tính không quan trọng, Nén dữ liệu, Giảm tính số hóa – dữ liệu thành mô hình, Rời rạc hóa và sinh cây khái niệm",
+    "B": "Tìm kiếm thêm thông tin có ích, xây dựng cây quyết định, phân nhóm dữ liệu",
+    "C": "Phân lớp dữ liệu, tìm đặc trưng của dữ liệu, loại bỏ nhiễu",
+    "D": "Loại bỏ phần tử ngoại lai, tìm các dữ liệu quan trọng, đưa về mô hình toán học",
+    "correct": "A"
+  },
+  {
+    "number": 210,
+    "question": "Thuật toán k-mean được sử dụng để:",
+    "A": "Phân cụm tập dữ liệu thành k tâm",
+    "B": "Phân tập dữ liệu thành các cụm sao cho mỗi cụm có k phần tử",
+    "C": "Phân cụm tập dữ liệu thành k cụm",
+    "D": "Phân cụm tập dữ liệu thành các cụm",
+    "correct": "C"
+  },
+  {
+    "number": 211,
+    "question": "Công thức chuẩn hóa theo phương pháp Min-Max nào đúng:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223244_1767454385.png",
+    "A": "Đáp án đúng: A",
+    "B": "Đáp án đúng: B",
+    "C": "Đáp án đúng: C",
+    "D": "Đáp án đúng: D",
+    "correct": "A"
+  },
+  {
+    "number": 212,
+    "question": "Công thức chuẩn hóa theo Tỷ lệ thập phân nào đúng:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223305_1767454401.png",
+    "A": "Đáp án đúng: A",
+    "B": "Đáp án đúng: B",
+    "C": "Đáp án đúng: C",
+    "D": "Đáp án đúng: D",
+    "correct": "A"
+  },
+  {
+    "number": 213,
+    "question": "Cho miền giá trị từ 12000 đến 98000, Sử dụng phương pháp Min-Max để chuẩn hóa về đoạn [0.0 ; 1.0]. Giá trị 73000 được chuẩn hóa là:",
+    "A": "0.800",
+    "B": "0.500",
+    "C": "0.716",
+    "D": "Giá trị khác",
+    "correct": "C"
+  },
+  {
+    "number": 214,
+    "question": "Cho miền giá trị từ 120 đến 980, Sử dụng phương pháp Min-Max để chuẩn hóa về đoạn [0.0 ; 10]. Giá trị 550 được chuẩn hóa là:",
+    "A": "5.0",
+    "B": "9.0",
+    "C": "8.0",
+    "D": "Giá trị khác",
+    "correct": "A"
+  },
+  {
+    "number": 215,
+    "question": "Cho miền giá trị của A từ -986 đến 917, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, miền giá trị của A sau khi chuẩn hóa là:",
+    "A": "0.0 đến 1.0",
+    "B": "0.0 đến 9.17",
+    "C": "-0.986 đến 0.917",
+    "D": "Giá trị khác",
+    "correct": "C"
+  },
+  {
+    "number": 216,
+    "question": "Cho giá trị của A là 1500, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, giá trị của A sau khi chuẩn hóa là:",
+    "A": "0.015",
+    "B": "0.15",
+    "C": "1.5",
+    "D": "Giá trị khác",
+    "correct": "B"
+  },
+  {
+    "number": 217,
+    "question": "Phát biểu nào đúng về Phương pháp phân tích thành phần chính (Principal Component Analysis-PCA):",
+    "A": "Tìm đặc trưng quan trọng của tập dữ liệu",
+    "B": "Áp dụng cho mọi loại dữ liệu",
+    "C": "Chỉ áp dụng cho dữ liệu số và dùng khi số chiều vector lớn",
+    "D": "Chỉ áp dụng cho dữ liệu văn bản và dùng khi số chiều vector lớn",
+    "correct": "C"
+  },
+  {
+    "number": 218,
+    "question": "Phát biểu nào đúng về Phương pháp phân tích thành phần chính (Principal Component Analysis-PCA):",
+    "A": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành 1 vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính",
+    "B": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu k chiều: k thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính",
+    "C": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector đại diện để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính",
+    "D": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính",
+    "correct": "D"
+  },
+  {
+    "number": 219,
+    "question": "Rời rạc hóa là:",
+    "A": "Đưa dữ liệu về dạng số nhị phân",
+    "B": "Chuyển đổi dữ liệu sang dạng sóng điện tử",
+    "C": "Biểu diễn dữ liệu thành dạng dữ liệu không liên tục",
+    "D": "Rút gọn số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của thuộc tính thành các đoạn. Nhãn đoạn sau đó được dùng để thay thế giá trị thực",
+    "correct": "D"
+  },
+  {
+    "number": 220,
+    "question": "Cho L là tập mục thường xuyên, S là tập con của L thì với mọi tập con S' của S ta có:",
+    "A": "Confidence(S'→L-S) = Confidence(S→L-S)",
+    "B": "Confidence(S'→L-S) > Confidence(S→L-S)",
+    "C": "Không so sánh được Confidence(S'→L-S) và Confidence(S→L-S)",
+    "D": "Confidence(S'→L-S) <= Confidence(S→L-S)",
+    "correct": "D"
+  },
+  {
+    "number": 221,
+    "question": "Cho X, Y là các tập mục, X là tập con của Y thì ta có:",
+    "A": "Support(X) <= Support(Y)",
+    "B": "Support(X) = Support(Y)",
+    "C": "Support(X) >= Support(Y)",
+    "D": "Không so sánh được Support(X) và Support(Y)",
+    "correct": "C"
+  },
+  {
+    "number": 222,
+    "question": "Cho X={A,B}, Y={A,B,C} là các tập mục, ta có:",
+    "A": "Support(X) = Support(Y)",
+    "B": "Support(X) <= Support(Y)",
+    "C": "Support(X) >= Support(Y)",
+    "D": "Không so sánh được Support(X) và Support(Y)",
+    "correct": "C"
+  },
+  {
+    "number": 223,
+    "question": "Cho X không là tập mục thường xuyên thì với mọi tập Y chứa X ta có kết luận:",
+    "A": "X là tập mục thường xuyên",
+    "B": "Y không là tập mục thường xuyên",
+    "C": "Y là tập mục thường xuyên",
+    "D": "Không thể kết luận được điều gì",
+    "correct": "B"
+  },
+  {
+    "number": 224,
+    "question": "Cho X={A,B,C} là tập mục thường xuyên, Y={A,B} ta có kết luận:",
+    "A": "X không là tập mục thường xuyên",
+    "B": "Y không là tập mục thường xuyên",
+    "C": "Y là tập mục thường xuyên",
+    "D": "C là tập mục thường xuyên",
+    "correct": "C"
+  },
+  {
+    "number": 225,
+    "question": "Kết luận nào sau đây là sai:",
+    "A": "Cho tập mục X={X1, X2, ..., Xn}. Nếu tất cả các mục Xi trong X đều không là tập mục thường xuyên thì mọi tập con Y của X cũng không là tập mục thường xuyên",
+    "B": "Tập con của một tập mục thường xuyên là tập mục thường xuyên",
+    "C": "Tập con của một tập mục thường xuyên không là tập mục thường xuyên",
+    "D": "Nếu luật kết hợp A→BC thỏa mãn điều kiện của bài toán thì AB→C cũng là luật kết hợp thỏa mãn điều kiện của bài toán",
+    "correct": "C"
+  },
+  {
+    "number": 226,
+    "question": "Cho X ={A,B} không là tập mục thường xuyên, Y = {A,B,C} ta có kết luận:",
+    "A": "Y là tập mục thường xuyên",
+    "B": "X là tập mục thường xuyên",
+    "C": "C không là tập mục thường xuyên",
+    "D": "Y không là tập mục thường xuyên",
+    "correct": "D"
+  },
+  {
+    "number": 227,
+    "question": "Cho X ={X1, X2, ..., Xn} là tập các mục. Y là tập con của X. Nếu tất cả các mục Xi đều không là tập mục không thường xuyên thì ta có kết luận:",
+    "A": "X là tập mục thường xuyên",
+    "B": "Y không là tập mục thường xuyên",
+    "C": "Y là tập mục thường xuyên",
+    "D": "Tập X – Y là tập mục thường xuyên",
+    "correct": "B"
+  },
+  {
+    "number": 228,
+    "question": "Ý tưởng chính của thuật toán Apriori là:",
+    "A": "Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Tập k item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách. Loại bỏ các tập item không thỏa độ hỗ trợ và độ tin cậy",
+    "B": "Tạo bảng chứa các item phổ biến, loại bỏ các item không phổ biến. Giả sử có k item là ứng viên. Tính các tập mục mà mỗi mục có số lượng phần tử là tổ hợp chập 1, 2, 3, ... k của k item. Loại bỏ các item không thỏa mãn độ hỗ trợ và độ tin cậy",
+    "C": "Lần lượt tạo ra danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách. Loại bỏ các tập item không thỏa độ hỗ trợ và độ tin cậy",
+    "D": "Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Mỗi tập item được tạo ra phải được tính toán độ hỗ trợ và độ tin cậy. Tập k-item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách",
+    "correct": "D"
+  },
+  {
+    "number": 229,
+    "question": "Cho tập mục thường xuyên X có độ dài k (k mục), từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+    "A": "2^k không tính luật X → ∅ và ∅ → X",
+    "B": "k luật",
+    "C": "2^k-2, không tính luật X → ∅ và ∅ → X",
+    "D": "Vô số luật kết hợp",
+    "correct": "C"
+  },
+  {
+    "number": 230,
+    "question": "Cho tập mục thường xuyên X={A,B,C}, từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+    "A": "1 luật",
+    "B": "8 luật, không tính luật X → ∅ và ∅ → X",
+    "C": "3 luật",
+    "D": "6 luật, không tính luật X → ∅ và ∅ → X",
+    "correct": "D"
+  },
+  {
+    "number": 231,
+    "question": "Cho tập mục thường xuyên X={A,B,C,D}, từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+    "A": "14 luật, không tính luật X → ∅ và ∅ → X",
+    "B": "16 luật, không tính luật ∅ → X",
+    "C": "3 luật",
+    "D": "1 luật",
+    "correct": "A"
+  },
+  {
+    "number": 232,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori, sau lần duyệt thứ hai, danh sách L2 chứa các tập mục thường xuyên có 2-item được tạo ra là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223350_1767454450.png",
+    "A": "L2={{A,D}, {B,D}, {B,E}, {C,E}}",
+    "B": "L2={{B,C}, {B,E}, {C,E}}",
+    "C": "L2={{A,C}, {C,E}}",
+    "D": "L2={{A,C}, {B,C}, {B,E}, {C,E}}",
+    "correct": "D"
+  },
+  {
+    "number": 233,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori, sau lần duyệt thứ hai, các tập mục có 2-item được không thỏa mãn độ hỗ trợ tối thiểu là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223350_1767454475.png",
+    "A": "{A,B} và {A,D}",
+    "B": "{A,C} và {B,C}",
+    "C": "{A,B} và {A,E}",
+    "D": "{A,C}, {B,E}",
+    "correct": "C"
+  },
+  {
+    "number": 234,
+    "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%). Sử dụng thuật toán Apriori, cho L2={{A,C}, {B,C}, {B,E}, {C,E}} là danh sách các tập mục thường xuyên có 2-item. Giả sử tập mục {A,B} và {A,E} không là tập mục thường xuyên. Sau khi ghép các tập mục thường xuyên 2-item với nhau để được danh sách L3 chứa các tập mục thường xuyên có 3-item, L3 là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223350_1767454484.png",
+    "A": "L3={{B,C,E}}",
+    "B": "L3={{A,B,C}}",
+    "C": "L3={{A,C,E} và {B,C,E}}",
+    "D": "L3={{A,B,C} và {A,C,E}}",
+    "correct": "A"
+  },
+  {
+    "number": 235,
+    "question": "Cho tập ví dụ học như bảng. Theo phân lớp Bayes thì bộ X={Outlook='Overcast', Temperature='Cold', Humidity='Normal', Wind='Strong'} thuộc lớp nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223459_1767454517.png",
+    "A": "Không phân lớp được",
+    "B": "Lớp Play Ball='No'",
+    "C": "Lớp Outlook='Overcast'",
+    "D": "Lớp Play Ball='Yes'",
+    "correct": "D"
+  },
+  {
+    "number": 236,
+    "question": "Cho tập ví dụ học như bảng. Theo phân lớp Bayes thì bộ X={Outlook='Rain', Temperature='Cold', Humidity='High', Wind='Weak'} thuộc lớp nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223459_1767454533.png",
+    "A": "Không phân lớp được",
+    "B": "Lớp Play Ball='Yes'",
+    "C": "Lớp Outlook='Rain'",
+    "D": "Lớp Play Ball='No'",
+    "correct": "D"
+  },
+  {
+    "number": 237,
+    "question": "Cho tập ví dụ học như bảng. Theo phân lớp Bayes thì bộ X={Outlook='Rain', Temperature='Cold', Humidity='Normal', Wind='Weak'} thuộc lớp nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223459_1767454543.png",
+    "A": "Không phân lớp được",
+    "B": "Lớp Play Ball='Yes'",
+    "C": "Lớp Outlook='Rain'",
+    "D": "Lớp Play Ball='No'",
+    "correct": "D"
+  },
+  {
+    "number": 238,
+    "question": "Cho tập ví dụ học như bảng. Theo phân lớp Bayes thì bộ X={Outlook='Sunny', Temperature='Cold', Humidity='Normal', Wind='Strong'} thuộc lớp nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223459_1767454554.png",
+    "A": "Lớp Outlook='Rain'",
+    "B": "Không phân lớp được",
+    "C": "Lớp Play Ball='No'",
+    "D": "Lớp Play Ball='Yes'",
+    "correct": "D"
+  },
+  {
+    "number": 239,
+    "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút f là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223555_1767454572.png",
+    "A": "{f:4, c:1}",
+    "B": "{f:4}",
+    "C": "{f:3, c:3, a:3}",
+    "D": "Cây rỗng",
+    "correct": "D"
+  },
+  {
+    "number": 240,
+    "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút C là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223555_1767454588.png",
+    "A": "{f:1, c:1}",
+    "B": "{f:4}",
+    "C": "{f:4, c:1}",
+    "D": "Cây rỗng",
+    "correct": "D"
+  },
+  {
+    "number": 241,
+    "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút a là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223555_1767454605.png",
+    "A": "{f:4, c:3, a:3}",
+    "B": "{f:3, c:3, a:3}",
+    "C": "{f:4, c:3}",
+    "D": "{f:3, c:3}",
+    "correct": "D"
+  },
+  {
+    "number": 242,
+    "question": "Cho đồ thị như hình vẽ, đồ thị trên biểu diễn gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223648_1767454695.png",
+    "A": "So sánh 2 thuật toán FP-Growth và Apriori",
+    "B": "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo số lượng giao dịch (nghìn giao dịch)",
+    "C": "So sánh Thời gian thực thi với số lượng giao dịch",
+    "D": "Mối quan hệ giữa 2 thuật toán FP-Growth và Apriori",
+    "correct": "B"
+  },
+  {
+    "number": 243,
+    "question": "Cho đồ thị như hình vẽ. Từ đồ thị ta thấy:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223648_1767454710.png",
+    "A": "Hai thuật toán FP-Growth và Apriori đều thực thi với thời gian rất nhỏ",
+    "B": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth",
+    "C": "Với cùng số lượng giao dịch như nhau, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi của thuật toán Apriori",
+    "D": "Với cùng số lượng giao dịch như nhau, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+    "correct": "C"
+  },
+  {
+    "number": 244,
+    "question": "Cho đồ thị như hình vẽ. Nhận xét nào sau đây là sai:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223648_1767454719.png",
+    "A": "Với cùng số lượng giao dịch như nhau, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+    "B": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth",
+    "C": "Khi số lượng giao tác rất nhỏ, thời gian thực thi của 2 thuật toán FP-Growth và Apriori là tương đương",
+    "D": "Thuật toán FP-Growth thực hiện nhanh hơn thuật toán Apriori",
+    "correct": "B"
+  },
+  {
+    "number": 245,
+    "question": "Cho đồ thị như hình vẽ, đồ thị trên biểu diễn gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223841_1767454741.png",
+    "A": "So sánh 2 thuật toán FP-Growth và Apriori theo ngưỡng độ tin cậy",
+    "B": "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori trên 2 Database D1 và Database D2",
+    "C": "Mối quan hệ giữa 2 thuật toán FP-Growth và Apriori",
+    "D": "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo ngưỡng của độ hỗ trợ trên 2 Database D1 và Database D2",
+    "correct": "D"
+  },
+  {
+    "number": 246,
+    "question": "Cho đồ thị như hình vẽ. Từ đồ thị ta thấy:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223841_1767454752.png",
+    "A": "Hai thuật toán FP-Growth và Apriori đều thực thi với thời gian rất nhỏ",
+    "B": "Với cùng ngưỡng của độ hỗ trợ, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi của thuật toán Apriori",
+    "C": "Với cùng ngưỡng của độ hỗ trợ, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+    "D": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth",
+    "correct": "C"
+  },
+  {
+    "number": 247,
+    "question": "Cho đồ thị như hình vẽ. Nhận xét nào sau đây là sai:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223841_1767454761.png",
+    "A": "Khi số ngưỡng của độ hỗ trợ rất lớn, thời gian thực thi của 2 thuật toán FP-Growth và Apriori là tương đương",
+    "B": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth",
+    "C": "Với cùng ngưỡng độ hỗ trợ, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+    "D": "Thuật toán FP-Growth thực hiện nhanh hơn thuật toán Apriori",
+    "correct": "B"
+  },
+  {
+    "number": 248,
+    "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng: Giả sử kết luận C có thể nhận một trong n giá trị C1,C2,...,Cn . Entropy của kết luận C được tính theo công thức:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223922_1767454779.png",
+    "A": "Đáp án đúng: A",
+    "B": "Đáp án đúng: B",
+    "C": "Đáp án đúng: C",
+    "D": "Đáp án đúng: D",
+    "correct": "A"
+  },
+  {
+    "number": 249,
+    "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng: Kết luận C có thể nhận một trong n giá trị C1,C2,...,Cn. Thuộc tính A có m giá trị {a1,a2,...,am}. Entropy của A=aj được tính theo công thức:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-223944_1767454801.png",
+    "A": "Đáp án đúng: A",
+    "B": "Đáp án đúng: B",
+    "C": "Đáp án đúng: C",
+    "D": "Đáp án đúng: D",
+    "correct": "A"
+  },
+  {
+    "number": 250,
+    "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng: Kết luận C có thể nhận một trong n giá trị C1,C2,...,Cn . Thuộc tính A có m giá trị {a1,a2,...,am}. Entropy của A được tính theo công thức:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224011_1767454826.png",
+    "A": "Đáp án đúng: A",
+    "B": "Đáp án đúng: B",
+    "C": "Đáp án đúng: C",
+    "D": "Đáp án đúng: D",
+    "correct": "A"
+  },
+  {
+    "number": 251,
+    "question": "Cho tập ví dụ học như bảng. X={Outlook='Sunny', Temperature='Cold', Humidity='Normal', Wind='Strong'} là một mẫu. Thuộc tính Wind có các giá trị 'Weak' và 'Strong', với:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224026_1767454846.png",
+    "A": "P(Weak | Yes)=1/3; P(Weak | No) = 2/3; P(Strong | Yes) = 3/3; P(Strong | No) = 1/3",
+    "B": "P(Weak | Yes)=2/3; P(Weak | No) = 0/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3",
+    "C": "P(Weak | Yes)=2/3; P(Weak | No) = 1/3; P(Strong | Yes) = 2/3; P(Strong | No) = 2/3",
+    "D": "P(Weak | Yes)=2/3; P(Weak | No) = 2/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3",
+    "correct": "D"
+  },
+  {
+    "number": 252,
+    "question": "Cho tập ví dụ học như bảng. X={Outlook='Sunny', Temperature='Cold', Humidity='Normal', Wind='Strong'} là một mẫu. Thuộc tính Humidity có các giá trị 'Normal' và 'High', với:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224026_1767454856.png",
+    "A": "P(Normal | Yes)=2/3; P(Normal | No) = 1/3; P(High | Yes) = 1/3; P(High | No)= 2/3",
+    "B": "P(Normal | Yes)=0/3; P(Normal | No) = 2/3; P(High | Yes) = 3/3; P(High | No)= 2/3",
+    "C": "P(Normal | Yes)=3/3; P(Normal | No) = 1/3; P(High | Yes) = 0/3; P(High | No)= 2/3",
+    "D": "P(Normal | Yes)=1/3; P(Normal | No) = 3/3; P(High | Yes) = 0/3; P(High | No)= 2/3",
+    "correct": "C"
+  },
+  {
+    "number": 253,
+    "question": "Cho 3 điểm x, y, z. Độ đo khoảng cách d phải thỏa mãn các điều kiện nào:",
+    "A": "d(x,y) >= 0; d(x,y) = d(y,x); d(x,x) = 0; d(x,y) <= d(x,z) + d(z,y)",
+    "B": "d(x,y) >= 0; d(x,y) <= d(x,z) + d(z,y)",
+    "C": "d(x,y) > 0; d(x,y) = d(y,x); d(x,y) = 0; d(x,y) <= d(x,z) + d(z,y)",
+    "D": "d(x,y) > =0; d(x,x) = 0; d(x,y) <= d(x,z) + d(z,y)",
+    "correct": "A"
+  },
+  {
+    "number": 254,
+    "question": "Khi chọn đại diện cho cụm, có thể chọn các đại diện sau:",
+    "A": "Đại diện điểm, đại diện siêu cầu",
+    "B": "Đại diện siêu phẳng, đại diện điểm",
+    "C": "Đại diện điểm, đại diện siêu phẳng và đại diện siêu cầu",
+    "D": "Đại diện siêu cầu, đại diện siêu phẳng",
+    "correct": "C"
+  },
+  {
+    "number": 255,
+    "question": "Có N phần tử cần chia thành m cụm, mỗi cụm có ít nhất 1 phần tử. Gọi S(N,m) là số cách chia N phần tử vào m cụm. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+    "A": "S(N, m) = m.S(N, m) + S(N - 1, m - 1)",
+    "B": "S(N, m) = S(N - 1, m) + m.S(N - 1, m - 1)",
+    "C": "S(N, m) = m.S(N - 1, m) + S(N - 1, m - 1)",
+    "D": "S(N, m) = N.S(N - 1, m) + S(N - 1, m - 1)",
+    "correct": "C"
+  },
+  {
+    "number": 256,
+    "question": "Có N phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+    "A": "S(N,2) = 2^N",
+    "B": "S(N,2) = 2^(N-1) - 1",
+    "C": "S(N,2) = 2^(N-1)",
+    "D": "S(N,2) = 2^N – 1",
+    "correct": "B"
+  },
+  {
+    "number": 257,
+    "question": "Có N phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+    "A": "S(N,2) = 2^(N-1) - 1",
+    "B": "S(N,2) = 2^N",
+    "C": "S(N,2) = 2^(N-1)",
+    "D": "S(N,2) = 2^N – 1",
+    "correct": "A"
+  },
+  {
+    "number": 258,
+    "question": "Có 4 phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Hỏi có bao nhiêu cách chia cụm:",
+    "A": "15 cách",
+    "B": "7 cách",
+    "C": "16 cách",
+    "D": "1 cách",
+    "correct": "B"
+  },
+  {
+    "number": 259,
+    "question": "Có 5 phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Hỏi có bao nhiêu cách chia cụm:",
+    "A": "7 cách",
+    "B": "1 cách",
+    "C": "32 cách",
+    "D": "15 cách",
+    "correct": "D"
+  },
+  {
+    "number": 260,
+    "question": "Hãy chọn định nghĩa đúng về Ma trận không tương tự:",
+    "A": "Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm ở vị trí (i, j) bằng độ không tương tự d(xi, xj) giữa hai vector xi và xj",
+    "B": "Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm ở vị trí (i, j) có giá trị là ij",
+    "C": "Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm ở vị trí (i, j) bằng 0",
+    "D": "Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm trên đường chéo chính bằng 0, các phần tử khác có giá trị bất kỳ",
+    "correct": "A"
+  },
+  {
+    "number": 261,
+    "question": "Phát biểu nào sau đây không đúng về Ma trận không tương tự:",
+    "A": "Là ma trận đối xứng qua đường chéo chính",
+    "B": "Là ma trận cho biết độ không tương tự giữa 2 phần tử bất kỳ",
+    "C": "Là ma trận mà các phần tử trên đường chéo chính bằng 1",
+    "D": "Các phần tử nằm trên đường chéo chính có giá trị 0",
+    "correct": "C"
+  },
+  {
+    "number": 262,
+    "question": "Sơ đồ gần gũi là:",
+    "A": "Sơ đồ gần gũi là sơ đồ không tương tự",
+    "B": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau tạo thành sơ đồ hình cây",
+    "C": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau ở lần đầu tiên. Khi sử dụng độ đo không tương tự (tương tự), sơ đồ gần gũi được gọi là một sơ đồ không tương tự (tương tự)",
+    "D": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi biểu diễn mối quan hệ giữa các phần tử trong quá trình phân cụm",
+    "correct": "C"
+  },
+  {
+    "number": 263,
+    "question": "Độ phức tạp của thuật toán k-Mean là:",
+    "A": "O(n*k*t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp",
+    "B": "O(n^2) trong đó n là số phần tử cần phân cụm",
+    "C": "O(n) trong đó n là số phần tử cần phân cụm",
+    "D": "O(n+k+t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp",
+    "correct": "A"
+  },
+  {
+    "number": 264,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau:\nSử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên ta gom x1, x2 hình thành cụm C1={x1, x2}, bước thứ 2 ta sẽ thực hiện thế nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454881.png",
+    "A": "Gom x3 với C1",
+    "B": "Gom x4 với C1",
+    "C": "Gom x3 với x5",
+    "D": "Gom x3 với x4",
+    "correct": "D"
+  },
+  {
+    "number": 265,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, bước thứ 2 ta sẽ gom hai cụm nào với nhau:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454901.png",
+    "A": "Gom x4 với C1",
+    "B": "Gom x3 với C1",
+    "C": "Gom x3 với x4",
+    "D": "Gom x3 với x5",
+    "correct": "B"
+  },
+  {
+    "number": 266,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, ma trận không tương tự P1 được sinh ra có dòng thứ nhất liệt kê từ trái sang phải là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454910.png",
+    "A": "0 ; 9 ; 8 ; 7",
+    "B": "0 ; 2 ; 6 ; 5",
+    "C": "0 ; 9 ; 6 ; 5",
+    "D": "0 ; 2 ; 6 ; 6",
+    "correct": "B"
+  },
+  {
+    "number": 267,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, ma trận không tương tự P1 được sinh ra có dòng thứ nhất liệt kê từ trái sang phải là:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454921.png",
+    "A": "0 ; 9 ; 6 ; 5",
+    "B": "0 ; 2 ; 6 ; 5",
+    "C": "0 ; 9 ; 8 ; 7",
+    "D": "0 ; 2 ; 6 ; 6",
+    "correct": "C"
+  },
+  {
+    "number": 268,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên gom x1 và x2 hình thành cụm C1={x1, x2}; bước 2 ta gom C1 và x3 hình thành cụm C2={x1, x2, x3}. Hỏi bước thứ 3, ta sẽ gom thế nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454930.png",
+    "A": "Gom x4 với C2",
+    "B": "Gom x4 với C1",
+    "C": "Gom x4 với x5",
+    "D": "Gom x5 với C1",
+    "correct": "A"
+  },
+  {
+    "number": 269,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên gom x1 và x2 hình thành cụm C1={x1, x2}; bước 2 ta gom x3 và x4 hình thành cụm C2={x3, x4}. Hỏi bước thứ 3, ta sẽ gom thế nào:",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224103_1767454939.png",
+    "A": "Gom x3 với C2",
+    "B": "Gom x3 với x5",
+    "C": "Gom x5 với C2",
+    "D": "Gom C1 với x5",
+    "correct": "D"
+  },
+  {
+    "number": 270,
+    "question": "Phát biểu nào đúng về thuật toán liên kết đơn:",
+    "A": "Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Max{d(Ci, Cq); d(Cj, Cq)}",
+    "B": "Chọn 2 cụm xa nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Max{d(Ci, Cq); d(Cj, Cq)}",
+    "C": "Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Min{d(Ci, Cq); d(Cj, Cq)}",
+    "D": "Chọn 2 cụm xa nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Min{d(Ci, Cq); d(Cj, Cq)}",
+    "correct": "A"
+  },
+  {
+    "number": 271,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%)): Sau khi loại bỏ các item không thỏa mãn Min_Support, ta xây dựng lại bảng các item chỉ chứa các mục thường xuyên, trong mỗi giao dịch được sắp xếp theo độ giảm dần của độ thường xuyên. Anh (chị) hãy cho biết giao dịch thứ 2 sau khi được sắp xếp là gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767454970.png",
+    "A": "f, c, a, b, m, o",
+    "B": "c, a, b, m",
+    "C": "f, c, a, b, m, p",
+    "D": "a, b, c, d, e",
+    "correct": "C"
+  },
+  {
+    "number": 272,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%)): Anh (chị) hãy cho biết nhóm item bị loại bỏ do không thỏa mãn Min_Support là nhóm item nào?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767454980.png",
+    "A": "f, c, a, b, m, p",
+    "B": "d, e, g, h, i, j, k, l, n, o, s",
+    "C": "c, a, b, m",
+    "D": "a, b, c, d, e",
+    "correct": "B"
+  },
+  {
+    "number": 273,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%)), Anh (Chị) hãy cho biết các item nào có độ hỗ trợ là 80%?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767454991.png",
+    "A": "f và c",
+    "B": "c và a",
+    "C": "a, b và m",
+    "D": "f, a và c",
+    "correct": "A"
+  },
+  {
+    "number": 274,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%)), Anh (chị) hãy cho biết độ hỗ trợ của tập mục {f, c} là bao nhiêu?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767455001.png",
+    "A": "80%",
+    "B": "100%",
+    "C": "Giá trị khác",
+    "D": "60%",
+    "correct": "D"
+  },
+  {
+    "number": 275,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%), Min_Conference = 70%). Anh (chị) hãy cho biết luật kết hợp nào thỏa mãn độ hỗ trợ và độ tin cậy tối thiểu?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767455015.png",
+    "A": "a--> p",
+    "B": "b-->c",
+    "C": "c--> f",
+    "D": "m --> p",
+    "correct": "C"
+  },
+  {
+    "number": 276,
+    "question": "Cho CSDL giao dịch như bảng sau (Min_Support = 3 (60%), Min_Conference = 100%). Anh (chị) hãy cho biết trong các luật kết hợp sau, luật nào thỏa mãn độ hỗ trợ và độ tin cậy tối thiểu?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224220_1767455026.png",
+    "A": "a--> c",
+    "B": "c--> a",
+    "C": "b-->c",
+    "D": "f --> c",
+    "correct": "A"
+  },
+  {
+    "number": 277,
+    "question": "Cho cây quyết định như hình sau, Anh (chị) hãy cho biết có bao nhiêu luật sinh ra từ cây quyết định trên?",
+    "A": "3 luật",
+    "B": "2 luật",
+    "C": "4 luật",
+    "D": "5 luật",
+    "correct": "D"
+  },
+  {
+    "number": 278,
+    "question": "Khoảng cách Ơclit giữa 2 cụm C1, C2 được định nghĩa là khoảng cách lớn nhất giữa phần tử x thuộc C1 và y thuộc C2 (x, y bất kỳ). Cho C1 gồm các phần tử x1=(1,0,0), x2=(2, 0, 0), x3=(0, 0, 0); C2 gồm các phần tử y1=(0, 2, 1), y2=(3, 4, 0 ). Anh (chị) hãy cho biết khoảng cách d giữa cụm C1 và C2 có giá trị là gì?",
+    "A": "d=4",
+    "B": "d=5",
+    "C": "d=3",
+    "D": "Giá trị khác",
+    "correct": "B"
+  },
+  {
+    "number": 279,
+    "question": "Khoảng cách Ơclit giữa 2 cụm C1, C2 được định nghĩa là khoảng cách lớn nhất giữa phần tử x thuộc C1 và y thuộc C2 (x, y bất kỳ). Cho C1 gồm các phần tử x1=(1, 0, 0), x2=(2, 0, 0), x3=(0, 0, 0); C2 gồm các phần tử y1=(0, 2, 1), y2=(3, 4, 0 ). Anh (chị) hãy cho biết khoảng cách giữa cụm C1 và C2 là khoảng cách giữa 2 phần tử nào sau đây?",
+    "A": "x1 và y1",
+    "B": "x2 và y2",
+    "C": "x3 và y2",
+    "D": "x1 và y2",
+    "correct": "C"
+  },
+  {
+    "number": 280,
+    "question": "Khoảng cách Ơclit giữa 2 cụm C1, C2 được định nghĩa là khoảng cách bé nhất giữa phần tử x thuộc C1 và y thuộc C2 (x, y bất kỳ). Cho C1 gồm các phần tử x1=(1,1,0), x2=(2, 0, 0), x3=(0, 0, 0); C2 gồm các phần tử y1=(0, 2, 1), y2=(2, 2, 0 ). Anh (chị) hãy cho biết khoảng cách d giữa cụm C1 và C2 có giá trị là bao nhiêu?",
+    "A": "d=1.414",
+    "B": "d=2.000",
+    "C": "d=4.353",
+    "D": "d=1.021",
+    "correct": "A"
+  },
+  {
+    "number": 281,
+    "question": "Khoảng cách Ơclit giữa 2 cụm C1, C2 được định nghĩa là khoảng cách giữa các vector đại diện của cụm. Giả sử vector đại diện của cụm là vector trung bình của cụm. Cho C1 gồm x1=(1,0),x2=(3,2) ; C2 gồm y1=(3, 2) , y2=(7, 8). Anh (chị) hãy cho biết khoảng cách d giữa cụm C1 và C2 có giá trị là bao nhiêu ?",
+    "A": "d=6",
+    "B": "d=2",
+    "C": "d=5",
+    "D": "d = 1",
+    "correct": "C"
+  },
+  {
+    "number": 282,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau: Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x2, x3 vào cụm C1={x2, x3}, Anh (chị) hãy cho biết dòng thứ 2 của ma trận P1 là gì?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224357_1767455091.png",
+    "A": "0; 2; 5; 6",
+    "B": "2; 0; 3; 7",
+    "C": "2; 0; 1; 8",
+    "D": "9 ;1; 0 ;3",
+    "correct": "B"
+  },
+  {
+    "number": 283,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau: Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x2, x3 vào cụm C1={x2, x3}, bước 2 ta sẽ gom x1 và cụm C1 được C2={x1, x2, x3}, bước 3 ta sẽ gom x4 vào cụm C2 hình thành cụm C3= {x1, x2, x3, x4}. Anh (chị) hãy cho biết ngưỡng để hình thành cụm C3 là bao nhiêu?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224357_1767455105.png",
+    "A": "5",
+    "B": "10",
+    "C": "0",
+    "D": "3",
+    "correct": "D"
+  },
+  {
+    "number": 284,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau: Sử dụng thuật toán liên kết đơn (Single Linkage) để phân cụm tập dữ liệu trên. Anh (chị) hãy cho biết tất cả các phần tử được gom vào 1 cụm ở ngưỡng bằng bao nhiêu?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224357_1767455120.png",
+    "A": "3",
+    "B": "10",
+    "C": "4",
+    "D": "5",
+    "correct": "D"
+  },
+  {
+    "number": 285,
+    "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau: Sử dụng thuật toán liên kết đơn (Single Linkage) để xây dựng sơ đồ ngưỡng. Anh (chị) hãy cho biết cắt sơ đồ ngưỡng tại ngưỡng 3.5 thì hình thành bao nhiêu cụm?",
+    "image": "https://s3.eduquiz.io.vn/eduquiz/studio/channel/57135/question-img/screenshot-2026-01-03-224357_1767455162.png",
+    "A": "2 cụm",
+    "B": "3 cụm",
+    "C": "1 cụm",
+    "D": "4 cụm",
+    "correct": "A"
+  },
+  {
+    "number": 286,
+    "question": "Cho tập mẫu X và phương pháp phân lớp theo mô hình xác suất Bayes. Tập mẫu X được gán vào lớp C1 (Chơi = 'Không') với xác suất là bao nhiêu?",
+    "A": "P(C1)*P(X,C1) = 0.021.",
+    "B": "P(C1)*P(X,C1) = 0.01.",
+    "C": "P(C1)*P(X,C1) = 0.005.",
+    "D": "Giá trị khác.",
+    "correct": "C"
+  }
+]

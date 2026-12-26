@@ -190,9 +190,20 @@ function answerLabels($rawAnswer): array {
     return array_keys($labels);
 }
 
-function formatAnswer($rawAnswer): string {
-    $labels = answerLabels($rawAnswer);
-    return $labels ? implode(', ', $labels) : '-';
+function questionAnswerLabels(array $question): array {
+    $labels = answerLabels($question['correct_answer'] ?? '');
+    if (count($labels) !== 1) {
+        return $labels;
+    }
+
+    $text = $question['option_' . strtolower($labels[0])] ?? '';
+    if ($text === '') {
+        return $labels;
+    }
+
+    return array_values(array_filter(range('A', 'H'), static function (string $label) use ($question, $text): bool {
+        return ($question['option_' . strtolower($label)] ?? '') === $text;
+    }));
 }
 
 $examId = (int)($_GET['exam_id'] ?? $_GET['id'] ?? 0);
@@ -214,11 +225,20 @@ try {
     }
 
     $questionStmt = $pdo->prepare(
-        'SELECT question_num, question_text, image_url, option_a, option_b, option_c, option_d, option_e, option_f, option_g, option_h, correct_answer
+        'SELECT question_num, section_number, question_text, image_url, option_a, option_b, option_c, option_d, option_e, option_f, option_g, option_h, correct_answer
          FROM questions WHERE exam_id = ? ORDER BY question_num ASC, id ASC'
     );
     $questionStmt->execute([$examId]);
     $questions = $questionStmt->fetchAll();
+    $sectionCounts = [];
+    foreach ($questions as &$question) {
+        $section = (int)$question['section_number'];
+        if ($section > 0) {
+            $sectionCounts[$section] = ($sectionCounts[$section] ?? 0) + 1;
+        }
+        $question['display_number'] = $sectionCounts[$section] ?? (int)$question['question_num'];
+    }
+    unset($question);
 } catch (Throwable $error) {
     http_response_code(500);
     exit('Không thể tải đề thi: ' . e($error->getMessage()));
@@ -554,13 +574,14 @@ $author = trim((string)($exam['author'] ?? ''));
     </header>
 
     <div class="summary">
-      Có <?= count($questions) ?> câu hỏi. Phần đáp án tra cứu được đặt ở cuối tài liệu.
+      Có <?= count($questions) ?> câu hỏi<?= $sectionCounts ? ' trong ' . count($sectionCounts) . ' phần' : '' ?>. Phần đáp án tra cứu được đặt ở cuối tài liệu.
     </div>
 
     <section aria-label="Danh sách câu hỏi">
-      <?php foreach ($questions as $index => $question): ?>
+      <?php foreach ($questions as $question): ?>
         <?php
-          $questionNumber = (int)($question['question_num'] ?? ($index + 1));
+          $questionNumber = $question['display_number'];
+          $section = (int)$question['section_number'];
           $options = [
               'A' => $question['option_a'] ?? '',
               'B' => $question['option_b'] ?? '',
@@ -571,8 +592,11 @@ $author = trim((string)($exam['author'] ?? ''));
               'G' => $question['option_g'] ?? '',
               'H' => $question['option_h'] ?? '',
           ];
-          $correctLabels = answerLabels($question['correct_answer'] ?? '');
+          $correctLabels = questionAnswerLabels($question);
         ?>
+        <?php if ($section && $questionNumber === 1): ?>
+          <h2>Phần <?= $section ?></h2>
+        <?php endif; ?>
         <article class="question">
           <div class="question-heading">
             <span class="question-number">Câu <?= $questionNumber ?></span>
@@ -601,9 +625,13 @@ $author = trim((string)($exam['author'] ?? ''));
     <section class="answer-key" aria-label="Đáp án">
       <h2>Đáp án tra cứu</h2>
       <div class="answer-grid">
-        <?php foreach ($questions as $index => $question): ?>
-          <?php $questionNumber = (int)($question['question_num'] ?? ($index + 1)); ?>
-          <div class="answer-item answer-item-correct">Câu <?= $questionNumber ?>: <strong><?= e(formatAnswer($question['correct_answer'] ?? '')) ?></strong></div>
+        <?php foreach ($questions as $question): ?>
+          <?php
+            $questionNumber = $question['display_number'];
+            $section = (int)$question['section_number'];
+            $labels = questionAnswerLabels($question);
+          ?>
+          <div class="answer-item answer-item-correct"><?= $section ? 'Phần ' . $section . ' · ' : '' ?>Câu <?= $questionNumber ?>: <strong><?= e($labels ? implode(', ', $labels) : '-') ?></strong></div>
         <?php endforeach; ?>
       </div>
     </section>

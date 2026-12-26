@@ -48,7 +48,7 @@ require_once __DIR__ . '/db.php';
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261217-sections"></script>
   <script>
     // Dark mode
     const darkModeBtn = document.getElementById('darkModeBtn');
@@ -78,14 +78,10 @@ require_once __DIR__ . '/db.php';
 
     let currentFilter = 'all';
     const reviewList = document.getElementById('reviewList');
+    const reviewOrder = Array.from(getQuestionSections(quizData), ([section, indexes]) =>
+      indexes.map((index, position) => ({ index, section, number: position + 1 }))
+    ).flat();
 
-    function answerLabels(answer) {
-      if (answer === null || answer === undefined) return [];
-      return Array.isArray(answer) ? answer : [answer];
-    }
-    function correctLabels(q) {
-      return Array.isArray(q.correct) ? q.correct : [q.correct];
-    }
     function escapeReviewHtml(value) {
       return String(value ?? '')
         .replace(/&/g, '&amp;')
@@ -100,12 +96,6 @@ require_once __DIR__ . '/db.php';
     function answerText(q, labels) {
       return labels.map(l => `<b>${escapeReviewHtml(l)}.</b> ${escapeReviewHtml(normalizeOptionText(q[l] || ''))}`).join('<br>');
     }
-    function sameAnswer(answer, q) {
-      const selected = answerLabels(answer).slice().sort().join('|');
-      const correct = correctLabels(q).slice().sort().join('|');
-      return selected !== '' && selected === correct;
-    }
-
     function formatReviewQuestionText(text) {
       let value = String(text || '')
         .replace(/^(?:(?:Câu\s*(?:số)?\s*\d+|\d+)[\s.:\)\/\-]+)+/gi, '')
@@ -193,19 +183,20 @@ require_once __DIR__ . '/db.php';
     function getItemStatus(index) {
       const ans = userAnswers[index];
       const q = quizData[index];
-      if (answerLabels(ans).length === 0) return 'skipped';
-      return sameAnswer(ans, q) ? 'correct' : 'wrong';
+      if (getAnswerLabels(ans).length === 0) return 'skipped';
+      return isCorrectAnswer(ans, q) ? 'correct' : 'wrong';
     }
 
     function renderReview() {
       reviewList.innerHTML = '';
-      quizData.forEach((q, i) => {
+      reviewOrder.forEach(({ index: i, section, number }) => {
+        const q = quizData[i];
         const status = getItemStatus(i);
         if (currentFilter !== 'all' && currentFilter !== status) return;
 
         const ans = userAnswers[i];
-        const selected = answerLabels(ans);
-        const correct = correctLabels(q);
+        const selected = getAnswerLabels(ans);
+        const correct = getAcceptedAnswerLabels(q);
 
         const card = document.createElement('div');
         card.className = `review-item ${status}`;
@@ -242,7 +233,7 @@ require_once __DIR__ . '/db.php';
 
         card.innerHTML = `
           <div class="review-item-header">
-            <b>Câu ${i + 1}: ${questionHtml}</b>
+            <b>${section ? `Phần ${section} · ` : ''}Câu ${number}: ${questionHtml}</b>
             ${statusBadge}
           </div>
           ${imgHtml}

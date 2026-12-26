@@ -93,6 +93,7 @@ class Database {
                     `id` INT AUTO_INCREMENT PRIMARY KEY,
                     `exam_id` INT NOT NULL,
                     `question_num` INT NOT NULL DEFAULT 1,
+                    `section_number` INT NULL,
                     `question_text` TEXT NOT NULL,
                     `option_a` TEXT NULL,
                     `option_b` TEXT NULL,
@@ -146,6 +147,7 @@ class Database {
                     id INTEGER PRIMARY KEY AUTOINCREMENT,
                     exam_id INTEGER NOT NULL,
                     question_num INTEGER NOT NULL DEFAULT 1,
+                    section_number INTEGER NULL,
                     question_text TEXT NOT NULL,
                     option_a TEXT,
                     option_b TEXT,
@@ -180,27 +182,20 @@ class Database {
             $pdo->exec('CREATE INDEX IF NOT EXISTS idx_exam_attempts_exam_id ON exam_attempts (exam_id)');
         }
 
-        self::ensureExtendedOptionColumns($pdo, $driver);
+        self::ensureQuestionColumns($pdo, $driver);
 
         // Tự động seed dữ liệu mẫu ban đầu nếu bảng exams trống
         self::seedDefaultData($pdo);
     }
 
-    private static function ensureExtendedOptionColumns(PDO $pdo, string $driver): void {
-        foreach (['f', 'g', 'h'] as $label) {
-            $column = 'option_' . $label;
-            if ($driver === 'mysql') {
-                $check = $pdo->prepare('SHOW COLUMNS FROM questions LIKE ?');
-                $check->execute([$column]);
-                if (!$check->fetch()) {
-                    $pdo->exec("ALTER TABLE questions ADD COLUMN `{$column}` TEXT NULL AFTER `option_e`");
-                }
-            } else {
-                $columns = $pdo->query('PRAGMA table_info(questions)')->fetchAll(PDO::FETCH_ASSOC);
-                $known = array_column($columns, 'name');
-                if (!in_array($column, $known, true)) {
-                    $pdo->exec("ALTER TABLE questions ADD COLUMN {$column} TEXT");
-                }
+    private static function ensureQuestionColumns(PDO $pdo, string $driver): void {
+        $known = $driver === 'mysql'
+            ? array_column($pdo->query('SHOW COLUMNS FROM questions')->fetchAll(), 'Field')
+            : array_column($pdo->query('PRAGMA table_info(questions)')->fetchAll(), 'name');
+
+        foreach (['option_f' => 'TEXT', 'option_g' => 'TEXT', 'option_h' => 'TEXT', 'section_number' => 'INTEGER'] as $column => $type) {
+            if (!in_array($column, $known, true)) {
+                $pdo->exec("ALTER TABLE questions ADD COLUMN {$column} {$type}");
             }
         }
     }
@@ -211,161 +206,58 @@ class Database {
             return;
         }
 
-        // Đọc các file JSON có sẵn để lấy câu hỏi thật
-        $dssFile = __DIR__ . DIRECTORY_SEPARATOR . 'he-ho-tro-quyet-dinh-quiz.json';
-        $iotFile = __DIR__ . DIRECTORY_SEPARATOR . 'internet-van-vat-iot-3.json';
-        $sampleFile = __DIR__ . DIRECTORY_SEPARATOR . 'questions.json';
+        $dmFile = __DIR__ . DIRECTORY_SEPARATOR . 'data-mining-10.json';
+        if (!file_exists($dmFile)) {
+            return;
+        }
+        $qList = json_decode((string)file_get_contents($dmFile), true);
+        if (!is_array($qList) || empty($qList)) {
+            return;
+        }
 
-        $readQuizJson = function($path) {
-            if (!file_exists($path)) return [];
-            $content = file_get_contents($path);
-            if (substr($content, 0, 3) === "\xEF\xBB\xBF") {
-                $content = substr($content, 3);
+        $now = date('Y-m-d H:i:s');
+        $stmt = $pdo->prepare("
+            INSERT INTO exams (title, description, author, organization, thumbnail, question_count, views_count, created_at, updated_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ");
+        $stmt->execute([
+            'Data Mining - Khai phá dữ liệu',
+            'Ngân hàng 286 câu hỏi trắc nghiệm môn Data Mining (Khai phá dữ liệu) - HUBT',
+            'Đạt Trần',
+            'Đại học Kinh doanh và Công nghệ Hà Nội',
+            'book_blue',
+            count($qList),
+            557,
+            $now,
+            $now
+        ]);
+
+        $examId = (int)$pdo->lastInsertId();
+        $qStmt = $pdo->prepare("
+            INSERT INTO questions (exam_id, question_num, question_text, option_a, option_b, option_c, option_d, option_e, correct_answer, explanation, image_url)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ");
+        $questionIndex = 1;
+        foreach ($qList as $q) {
+            if (!is_array($q)) continue;
+            $correct = $q['correct'] ?? 'A';
+            if (is_array($correct)) {
+                $correct = implode(',', $correct);
             }
-            if (substr($content, 0, 2) === "\xFF\xFE" || substr($content, 0, 2) === "\xFE\xFF") {
-                $content = mb_convert_encoding($content, 'UTF-8', 'UTF-16');
-            }
-            $data = json_decode($content, true);
-            if (!is_array($data)) return [];
-            if (isset($data['questions']) && is_array($data['questions'])) return $data['questions'];
-            if (isset($data['data']) && is_array($data['data'])) return $data['data'];
-            return $data;
-        };
-
-        $dssQuestions = $readQuizJson($dssFile);
-        $iotQuestions = $readQuizJson($iotFile);
-        $sampleQuestions = $readQuizJson($sampleFile);
-
-        // Tạo mảng câu hỏi phong phú đạt 200+ câu như trong ảnh
-        $makeQuestionBatch = function($baseList, $targetCount) {
-            if (empty($baseList)) return [];
-            $result = [];
-            while (count($result) < $targetCount) {
-                foreach ($baseList as $item) {
-                    $result[] = $item;
-                    if (count($result) >= $targetCount) break;
-                }
-            }
-            return $result;
-        };
-
-        // Chuẩn bị 4 đề "Kỹ nghệ phần mềm" như trong hình ảnh của anh Khánh
-        $initialExams = [
-            [
-                'title' => 'Kỹ nghệ phần mềm',
-                'author' => 'Moon San',
-                'organization' => 'Đại học Kinh doanh và Công nghệ...',
-                'thumbnail' => 'chalkboard',
-                'views_count' => 1437,
-                'created_at' => '2026-06-09 08:30:00',
-                'questions' => $makeQuestionBatch($dssQuestions, 230)
-            ],
-            [
-                'title' => 'Kỹ nghệ phần mềm',
-                'author' => 'Thiên Đế Thích',
-                'organization' => 'Đại học Kinh doanh và Công nghệ...',
-                'thumbnail' => 'book_yellow',
-                'views_count' => 213,
-                'created_at' => '2025-06-27 14:15:00',
-                'questions' => $makeQuestionBatch($iotQuestions, 209)
-            ],
-            [
-                'title' => 'Kỹ nghệ phần mềm',
-                'author' => 'Công nghệ',
-                'organization' => 'Đại học Kinh doanh và Công nghệ...',
-                'thumbnail' => 'book_orange',
-                'views_count' => 486,
-                'created_at' => '2025-06-27 10:20:00',
-                'questions' => $makeQuestionBatch($dssQuestions, 230)
-            ],
-            [
-                'title' => 'Kỹ nghệ phần mềm',
-                'author' => 'Trần Văn Đạt Đạt',
-                'organization' => 'Đại học Kinh doanh và Công nghệ...',
-                'thumbnail' => 'book_yellow',
-                'views_count' => 644,
-                'created_at' => '2025-06-26 16:45:00',
-                'questions' => $makeQuestionBatch($iotQuestions, 227)
-            ],
-            [
-                'title' => 'Hệ hỗ trợ quyết định (DSS)',
-                'author' => 'Khoa CNTT',
-                'organization' => 'Đại học Kinh doanh và Công nghệ Hà Nội',
-                'thumbnail' => 'book_blue',
-                'views_count' => 892,
-                'created_at' => '2026-08-15 09:00:00',
-                'questions' => $dssQuestions
-            ],
-            [
-                'title' => 'Internet vạn vật (IoT)',
-                'author' => 'Bộ môn Mạng & IoT',
-                'organization' => 'Đại học Kinh doanh và Công nghệ Hà Nội',
-                'thumbnail' => 'book_yellow',
-                'views_count' => 1105,
-                'created_at' => '2026-08-20 11:30:00',
-                'questions' => $iotQuestions
-            ]
-        ];
-
-        foreach ($initialExams as $item) {
-            $qList = is_array($item['questions']) ? $item['questions'] : [];
-            $countQ = count($qList);
-
-            $stmt = $pdo->prepare("
-                INSERT INTO exams (title, description, author, organization, thumbnail, question_count, views_count, created_at, updated_at)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ");
-            $stmt->execute([
-                $item['title'],
-                'Ngân hàng câu hỏi trắc nghiệm ' . $item['title'],
-                $item['author'],
-                $item['organization'],
-                $item['thumbnail'],
-                $countQ,
-                $item['views_count'],
-                $item['created_at'],
-                $item['created_at']
+            $qStmt->execute([
+                $examId,
+                $questionIndex,
+                (string)($q['question'] ?? ''),
+                (string)($q['A'] ?? ''),
+                (string)($q['B'] ?? ''),
+                (string)($q['C'] ?? ''),
+                (string)($q['D'] ?? ''),
+                (string)($q['E'] ?? ''),
+                (string)$correct,
+                '',
+                $q['image'] ?? null
             ]);
-
-            $examId = (int)$pdo->lastInsertId();
-
-            if ($countQ > 0) {
-                $qStmt = $pdo->prepare("
-                    INSERT INTO questions (exam_id, question_num, question_text, option_a, option_b, option_c, option_d, option_e, correct_answer, explanation, image_url)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                ");
-
-                $questionIndex = 1;
-                foreach ($qList as $q) {
-                    if (!is_array($q)) continue;
-                    $qText = $q['question'] ?? $q['q'] ?? ('Câu hỏi ' . $questionIndex);
-                    $a = $q['A'] ?? $q['a'] ?? ($q['options']['A'] ?? '');
-                    $b = $q['B'] ?? $q['b'] ?? ($q['options']['B'] ?? '');
-                    $c = $q['C'] ?? $q['c'] ?? ($q['options']['C'] ?? '');
-                    $d = $q['D'] ?? $q['d'] ?? ($q['options']['D'] ?? '');
-                    $e = $q['E'] ?? $q['e'] ?? ($q['options']['E'] ?? '');
-
-                    $correct = $q['correct'] ?? $q['answer'] ?? 'A';
-                    if (is_array($correct)) {
-                        $correct = json_encode($correct, JSON_UNESCAPED_UNICODE);
-                    }
-
-                    $qStmt->execute([
-                        $examId,
-                        $questionIndex,
-                        $qText,
-                        $a,
-                        $b,
-                        $c,
-                        $d,
-                        $e,
-                        (string)$correct,
-                        $q['explanation'] ?? '',
-                        $q['image'] ?? ($q['img'] ?? null)
-                    ]);
-                    $questionIndex++;
-                }
-            }
+            $questionIndex++;
         }
     }
 }
